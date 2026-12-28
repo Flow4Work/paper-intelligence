@@ -1,0 +1,630 @@
+{
+  "checkedAt": "2026-12-28",
+  "contentPages": [
+    [
+      "Paper – design, share, ship",
+      "Paper – 디자인하고, 공유하고, 출시하라",
+      "https://paper.design"
+    ],
+    [
+      "Pricing • Paper",
+      "요금제 • Paper",
+      "https://paper.design/pricing"
+    ],
+    [
+      "Paper MCP Server — docs",
+      "Paper MCP 서버 — 문서",
+      "https://paper.design/docs/mcp"
+    ],
+    [
+      "Paper vs Figma",
+      "Paper vs Figma 비교",
+      "https://paper.design/compare/figma"
+    ],
+    [
+      "Components in Paper, for you and your agent",
+      "컴포넌트, 나와 내 에이전트를 위해",
+      "https://paper.design/blog/components"
+    ],
+    [
+      "Downloads • Paper",
+      "다운로드 • Paper",
+      "https://paper.design/downloads"
+    ],
+    [
+      "Build Log • Paper",
+      "빌드 로그 • Paper",
+      "https://paper.design/build-log"
+    ],
+    [
+      "Paper vs Pencil",
+      "Paper vs Pencil 비교",
+      "https://paper.design/compare/pencil"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Figma",
+      "price": "Freemium · $5/mo (Vaneform entry price)",
+      "free": [
+        "The incumbent multiplayer design tool; Paper's comparison page argues Figma's proprietary WebGL canvas forces developers and agents to translate designs into code, unlike Paper's real HTML/CSS.",
+        "멀티플레이어 디자인 시장의 기존 강자. Paper 비교 페이지는 Figma의 독자 WebGL 캔버스 때문에 개발자와 에이전트가 코드로 옮기는 변환 단계가 필요하다고 주장한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/figma-com",
+      "note": [
+        "The incumbent multiplayer design tool; Paper's comparison page argues Figma's proprietary WebGL canvas forces developers and agents to translate designs into code, unlike Paper's real HTML/CSS.",
+        "멀티플레이어 디자인 시장의 기존 강자. Paper 비교 페이지는 Figma의 독자 WebGL 캔버스 때문에 개발자와 에이전트가 코드로 옮기는 변환 단계가 필요하다고 주장한다."
+      ]
+    },
+    {
+      "name": "Pencil",
+      "price": "Freemium · $16/mo (Vaneform entry price)",
+      "free": [
+        "Pen.dev's 'agentic canvas' shipped as a desktop app + IDE extension with a .pen JSON format; Paper's compare page positions it as local, single-user, with a custom renderer that needs translation to HTML/CSS.",
+        "Pen.dev의 '에이전틱 캔버스'. 데스크톱 앱과 IDE 확장으로 제공되며 .pen JSON 형식을 쓴다. Paper 비교 페이지는 로컬·단일 사용자 도구이고 렌더러가 HTML/CSS로 변환돼야 한다고 설명한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/pencil-dev",
+      "note": [
+        "Pen.dev's 'agentic canvas' shipped as a desktop app + IDE extension with a .pen JSON format; Paper's compare page positions it as local, single-user, with a custom renderer that needs translation to HTML/CSS.",
+        "Pen.dev의 '에이전틱 캔버스'. 데스크톱 앱과 IDE 확장으로 제공되며 .pen JSON 형식을 쓴다. Paper 비교 페이지는 로컬·단일 사용자 도구이고 렌더러가 HTML/CSS로 변환돼야 한다고 설명한다."
+      ]
+    },
+    {
+      "name": "Subframe",
+      "price": "Freemium · $20/mo (Vaneform entry price)",
+      "free": [
+        "'Design & build in one tool' — a visual editor that outputs production React/Tailwind UI; nearest visual-design-to-code rival in the same UI/UX prototyping niche.",
+        "'디자인과 빌드를 한 도구에서' — 프로덕션 React/Tailwind UI를 뽑아내는 비주얼 에디터. 같은 UI/UX 프로토타이핑 카테고리의 디자인→코드 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/subframe-com",
+      "note": [
+        "'Design & build in one tool' — a visual editor that outputs production React/Tailwind UI; nearest visual-design-to-code rival in the same UI/UX prototyping niche.",
+        "'디자인과 빌드를 한 도구에서' — 프로덕션 React/Tailwind UI를 뽑아내는 비주얼 에디터. 같은 UI/UX 프로토타이핑 카테고리의 디자인→코드 경쟁자."
+      ]
+    },
+    {
+      "name": "Magic Patterns",
+      "price": "Freemium · $20/mo (Vaneform entry price)",
+      "free": [
+        "'AI design tool for product teams' — prompt-to-UI generation for product teams, the same AI-assisted design buyer.",
+        "'제품 팀을 위한 AI 디자인 도구' — 프롬프트로 UI를 생성하며 같은 AI 보조 디자인 구매자를 노린다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/magicpatterns-com",
+      "note": [
+        "'AI design tool for product teams' — prompt-to-UI generation for product teams, the same AI-assisted design buyer.",
+        "'제품 팀을 위한 AI 디자인 도구' — 프롬프트로 UI를 생성하며 같은 AI 보조 디자인 구매자를 노린다."
+      ]
+    },
+    {
+      "name": "Onlook",
+      "price": "Freemium (Vaneform entry price)",
+      "free": [
+        "Positions itself as 'Cursor for Designers' — a visual editor where edits write straight to code, the closest AI-editor framing to Paper.",
+        "'디자이너를 위한 Cursor'를 표방 — 편집이 곧바로 코드에 반영되는 비주얼 에디터로, Paper와 가장 가까운 AI 에디터 포지셔닝."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/onlook-com",
+      "note": [
+        "Positions itself as 'Cursor for Designers' — a visual editor where edits write straight to code, the closest AI-editor framing to Paper.",
+        "'디자이너를 위한 Cursor'를 표방 — 편집이 곧바로 코드에 반영되는 비주얼 에디터로, Paper와 가장 가까운 AI 에디터 포지셔닝."
+      ]
+    },
+    {
+      "name": "v0",
+      "price": "Freemium · $30/mo (Vaneform entry price)",
+      "free": [
+        "Vercel's prompt-to-app builder (Vaneform category: AI App Builders & Low-Code); competes for the 'describe it and get UI' workflow rather than hand-design.",
+        "Vercel의 프롬프트→앱 빌더(Vaneform 분류: AI 앱 빌더·로우코드). 직접 디자인보다 '설명하면 UI가 나오는' 워크플로를 두고 경쟁한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/v0-app",
+      "note": [
+        "Vercel's prompt-to-app builder (Vaneform category: AI App Builders & Low-Code); competes for the 'describe it and get UI' workflow rather than hand-design.",
+        "Vercel의 프롬프트→앱 빌더(Vaneform 분류: AI 앱 빌더·로우코드). 직접 디자인보다 '설명하면 UI가 나오는' 워크플로를 두고 경쟁한다."
+      ]
+    },
+    {
+      "name": "Framer",
+      "price": "Freemium · $10/mo (Vaneform entry price)",
+      "free": [
+        "Design canvas that publishes websites and landing pages (Vaneform category: Website & Landing Page Builders); overlaps on hand-designed marketing sites and web-native rendering.",
+        "디자인 캔버스에서 웹사이트·랜딩페이지를 바로 게시(Vaneform 분류: 웹사이트·랜딩페이지 빌더). 손으로 디자인하는 마케팅 사이트와 웹 네이티브 렌더링에서 겹친다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/framer-com",
+      "note": [
+        "Design canvas that publishes websites and landing pages (Vaneform category: Website & Landing Page Builders); overlaps on hand-designed marketing sites and web-native rendering.",
+        "디자인 캔버스에서 웹사이트·랜딩페이지를 바로 게시(Vaneform 분류: 웹사이트·랜딩페이지 빌더). 손으로 디자인하는 마케팅 사이트와 웹 네이티브 렌더링에서 겹친다."
+      ]
+    },
+    {
+      "name": "Penpot",
+      "price": "Freemium · $7/mo (Vaneform entry price)",
+      "free": [
+        "Design & prototyping platform in the same UI/UX niche; its traffic is 42.5% search, the most SEO-driven rival in this set.",
+        "같은 UI/UX 카테고리의 디자인·프로토타이핑 플랫폼. 트래픽의 42.5%가 검색 유입으로 이 세트에서 SEO 의존도가 가장 높다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/penpot-app",
+      "note": [
+        "Design & prototyping platform in the same UI/UX niche; its traffic is 42.5% search, the most SEO-driven rival in this set.",
+        "같은 UI/UX 카테고리의 디자인·프로토타이핑 플랫폼. 트래픽의 42.5%가 검색 유입으로 이 세트에서 SEO 의존도가 가장 높다."
+      ]
+    },
+    {
+      "name": "Sketch",
+      "price": "Subscription · $12/mo (Vaneform entry price)",
+      "free": [
+        "Established Mac design tool (Vaneform: UI/UX Design & Prototyping); grows 6.29% MoM while Paper and most peers declined in Nov 2026.",
+        "오랜 맥용 디자인 도구(Vaneform: UI/UX 디자인·프로토타이핑). 2026년 11월 Paper와 대부분 경쟁사가 하락한 가운데 6.29% 성장했다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/sketch-com",
+      "note": [
+        "Established Mac design tool (Vaneform: UI/UX Design & Prototyping); grows 6.29% MoM while Paper and most peers declined in Nov 2026.",
+        "오랜 맥용 디자인 도구(Vaneform: UI/UX 디자인·프로토타이핑). 2026년 11월 Paper와 대부분 경쟁사가 하락한 가운데 6.29% 성장했다."
+      ]
+    },
+    {
+      "name": "Builder.io",
+      "price": "Freemium · $24/mo (Vaneform entry price)",
+      "free": [
+        "'Collaborative platform to build with AI agents' — AI-agent front-end building that overlaps with Paper's agent-to-code pitch for engineering-led buyers.",
+        "'AI 에이전트와 함께 만드는 협업 플랫폼' — 엔지니어링 중심 구매자를 노리는 에이전트→프론트엔드 영역에서 Paper의 에이전트-코드 제안과 겹친다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/builder-io",
+      "note": [
+        "'Collaborative platform to build with AI agents' — AI-agent front-end building that overlaps with Paper's agent-to-code pitch for engineering-led buyers.",
+        "'AI 에이전트와 함께 만드는 협업 플랫폼' — 엔지니어링 중심 구매자를 노리는 에이전트→프론트엔드 영역에서 Paper의 에이전트-코드 제안과 겹친다."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Big news: Components launched in Paper!",
+        "Big news: Components launched in Paper!"
+      ],
+      "url": "https://www.reddit.com/r/paperdesign/comments/1ylm0fp/big_news_components_launched_in_paper/",
+      "note": [
+        "Paper team announces agent-native components (synced real code, slots, overrides) in r/paperdesign; 73 upvotes, 8 comments.",
+        "Paper 팀이 에이전트 네이티브 컴포넌트(실제 코드 동기화, 슬롯, 오버라이드) 출시를 r/paperdesign에 알렸다. 추천 73, 댓글 8."
+      ]
+    },
+    {
+      "title": [
+        "Paper launches cloud agent support with Remote MCP",
+        "Paper launches cloud agent support with Remote MCP"
+      ],
+      "url": "https://www.reddit.com/r/paperdesign/comments/1xxys3t/paper_launches_cloud_agent_support_with_remote_mcp/",
+      "note": [
+        "Paper launches Remote MCP so cloud agents, CI and phones can drive Paper without the desktop app; metered like local MCP during the intro period.",
+        "Paper가 데스크톱 앱 없이도 클라우드 에이전트·CI·휴대폰에서 Paper를 다룰 수 있는 Remote MCP를 출시했다. 도입 기간에는 로컬 MCP와 같은 방식으로 과금된다."
+      ]
+    },
+    {
+      "title": [
+        "Rich text editing is live in Paper!",
+        "Rich text editing is live in Paper!"
+      ],
+      "url": "https://www.reddit.com/r/paperdesign/comments/1xm8a6s/rich_text_editing_is_live_in_paper/",
+      "note": [
+        "Paper ships character-level rich text styling inside a single text element.",
+        "Paper가 하나의 텍스트 요소 안에서 글자 단위 서식을 지원하는 리치 텍스트 편집을 출시했다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/paper-dot-design",
+      "kind": [
+        "Official company page",
+        "공식 회사 페이지"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/paper",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@paperdesign",
+      "kind": [
+        "Official channel",
+        "공식 채널"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/paper.design",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "url": "https://www.reddit.com/r/paperdesign/",
+      "kind": [
+        "Official subreddit",
+        "공식 서브레딧"
+      ]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.paper.design",
+      "kind": [
+        "Community",
+        "커뮤니티"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "YouTube demo ads with a real agent",
+        "실제 에이전트 작업 영상 광고"
+      ],
+      "body": [
+        "Paid distribution across YouTube is the first channel the posting names, and it asks for creative that is tested and scaled. Paper's public demos, such as the homepage feature blocks and the Paper Desktop launch, explain one capability at a time, so a short hook that shows an agent editing the canvas is still unproven in paid.",
+        "공고가 유료 배포 채널로 유튜브를 가장 먼저 꼽고, 소재를 테스트해 키우라고 요구한다. 홈페이지 기능 소개와 페이퍼 데스크톱 출시처럼 페이퍼의 공개 데모는 기능을 하나씩 설명하는 방식이라, 에이전트가 캔버스를 고치는 모습을 짧게 보여 주는 훅은 유료에서 아직 검증되지 않았다."
+      ],
+      "hypothesis": [
+        "A 15 second screen recording of an agent editing a Paper canvas beats a feature montage on cost per signup.",
+        "에이전트가 페이퍼 캔버스를 고치는 15초 화면 녹화가 기능 몽타주보다 가입당 비용이 낮다."
+      ],
+      "test": [
+        "Three YouTube creative variants against the same signup page, one hook each, equal budget, 14 days or 50k impressions per variant, then scale the winner.",
+        "같은 가입 페이지로 유튜브 소재 세 가지를 훅 하나씩, 같은 예산으로 14일 또는 소재당 노출 5만 회까지 돌린 뒤 승자를 키운다."
+      ],
+      "kpi": [
+        "Cost per signup and signup to activated user rate by variant.",
+        "소재별 가입당 비용과 가입에서 활성 사용자로 가는 비율."
+      ],
+      "guardrail": [
+        "Weekly spend capped and any variant paused if cost per signup exceeds the baseline by 50 percent for three days.",
+        "주간 예산 상한을 지키고 가입당 비용이 사흘 연속 기준선보다 50% 높으면 해당 소재를 멈춘다."
+      ],
+      "evidence": {
+        "audit": [
+          "homepage-demo",
+          "paid-creative"
+        ],
+        "reviewTopics": [
+          "learning curve",
+          "agent workflow"
+        ],
+        "pages": [
+          0,
+          4
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Pro prompt at the free plan limits",
+        "무료 한도 지점의 프로 안내"
+      ],
+      "body": [
+        "Pricing gives free workspaces unlimited editors but only 100 MCP tool calls a week and limited image generation, while Pro lists 1M calls a week. In r/paperdesign a leaving user wrote that coding agents seem to spend the Paper limit faster, so the upgrade moment clearly exists but the prompt may not name it plainly.",
+        "가격표에서 무료 워크스페이스는 편집자 무제한이지만 MCP 도구 호출이 주 100회, 이미지 생성은 제한적이고 프로는 주 1M 회다. r/paperdesign에는 코딩 에이전트가 페이퍼 한도를 더 빨리 쓴다는 글이 올라왔다. 업그레이드 순간은 분명히 있지만 안내가 한도를 담백하게 말해 주지 않을 수 있다."
+      ],
+      "hypothesis": [
+        "A prompt that names the exact limit and the Pro allowance lifts free team to paying team conversion.",
+        "정확한 한도와 프로 허용량을 적은 안내가 무료 팀에서 유료 팀으로의 전환을 올린다."
+      ],
+      "test": [
+        "In product prompt shown to active free teams that hit a limit, limit naming variant against the current experience, four weeks, 50/50 split by workspace.",
+        "한도에 부딪힌 활발한 무료 팀에 제품 내 안내를 보여 주고 한도 명시 버전과 현재 화면을 4주 동안 워크스페이스 단위 50대 50으로 비교한다."
+      ],
+      "kpi": [
+        "Paying team conversion rate per exposed free team.",
+        "안내를 본 무료 팀 기준 유료 팀 전환율."
+      ],
+      "guardrail": [
+        "Roll back if upgrades drop or prompted teams churn well above control.",
+        "업그레이드가 줄거나 안내를 본 팀의 이탈이 대조군보다 크게 높으면 되돌린다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "free-plan-limits"
+        ],
+        "reviewTopics": [
+          "free tier limits",
+          "pricing"
+        ],
+        "pages": [
+          1
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Plain language signup headline",
+        "쉬운 말 가입 페이지 헤드라인"
+      ],
+      "body": [
+        "The homepage headline reads design incredible followed by the connected canvas for teams shipping with agents, while the Figma comparison argues the same point in concrete words about real HTML and CSS that agents can read. A visitor arriving at signup from an ad may respond better to the concrete version.",
+        "홈페이지 헤드라인은 design incredible에 이어 teams shipping with agents를 위한 연결된 캔버스라고 말한다. 반면 피그마 비교 페이지는 에이전트가 읽을 수 있는 실제 HTML과 CSS라는 구체적인 말로 같은 주장을 한다. 광고를 보고 가입 페이지에 온 사람에게는 구체적인 문장이 더 잘 먹을 수 있다."
+      ],
+      "hypothesis": [
+        "A concrete headline about an HTML canvas agents can edit lifts signup completion more than the abstract brand line.",
+        "에이전트가 고칠 수 있는 HTML 캔버스라는 구체적 헤드라인이 추상적인 브랜드 문장보다 가입 완료를 높인다."
+      ],
+      "test": [
+        "A/B test on the signup page headline, 50/50, two weeks or 400 signups per arm.",
+        "가입 페이지 헤드라인 A/B 테스트, 50대 50, 2주 또는 그룹당 가입 400건까지."
+      ],
+      "kpi": [
+        "signup_completed rate per landing session.",
+        "가입 페이지 세션당 가입 완료율."
+      ],
+      "guardrail": [
+        "Stop if signup_started to signup_completed drops by more than 10 percent.",
+        "가입 시작에서 완료로 가는 비율이 10% 넘게 떨어지면 중단한다."
+      ],
+      "evidence": {
+        "audit": [
+          "homepage-message",
+          "signup-page"
+        ],
+        "reviewTopics": [
+          "positioning",
+          "ai agents"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "A clear first step on the Figma comparison",
+        "피그마 비교 페이지에 첫걸음 넣기"
+      ],
+      "body": [
+        "The Paper vs Figma page leans on a long feature table and embedded customer quotes about HTML and CSS on the canvas. A designer arriving from a Figma alternative search still has to work out alone what to try first.",
+        "Paper vs Figma 페이지는 긴 기능 비교표와 캔버스 위 HTML과 CSS를 말하는 고객 인용에 기대고 있다. 피그마 대안을 검색해 온 디자이너는 무엇부터 해 봐야 하는지 스스로 판단해야 한다."
+      ],
+      "hypothesis": [
+        "Adding a short try this first block with one primary action raises the compare page to signup rate.",
+        "무엇부터 해 볼지 짧게 안내하고 주요 버튼 하나를 두면 비교 페이지에서 가입으로 가는 비율이 오른다."
+      ],
+      "test": [
+        "Compare page variant with a three step try block and a single call to action against the current page, 21 days, traffic split by cookie.",
+        "세 단계 체험 안내와 버튼 하나를 넣은 비교 페이지와 현재 페이지를 21일 동안 쿠키 기준으로 나눠 비교한다."
+      ],
+      "kpi": [
+        "signup_started rate per compare page session.",
+        "비교 페이지 세션당 가입 시작률."
+      ],
+      "guardrail": [
+        "Page bounce rate must not rise against control.",
+        "대조군보다 페이지 이탈률이 오르면 안 된다."
+      ],
+      "evidence": {
+        "audit": [
+          "comparison-page",
+          "figma-comparison"
+        ],
+        "reviewTopics": [
+          "figma alternative",
+          "migration"
+        ],
+        "pages": [
+          2
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Answer platform questions on the download page",
+        "다운로드 페이지에서 기기 질문에 답하기"
+      ],
+      "body": [
+        "In r/paperdesign users ask about a Windows Arm64 build, an Intel Mac version and whether iOS work is supported through MCP. The homepage pushes a Paper Desktop download, so a visitor who is unsure their machine is supported may leave before trying Paper in the browser.",
+        "r/paperdesign에서 사용자들이 윈도우 Arm64 빌드, 인텔 맥 버전, MCP로 iOS 작업이 되는지를 묻는다. 홈페이지는 페이퍼 데스크톱 다운로드를 밀고 있어, 자기 기기가 되는지 확신이 없는 방문자는 브라우저 버전을 시도하기 전에 떠날 수 있다."
+      ],
+      "hypothesis": [
+        "Listing supported platforms and a one click open in browser option lifts download page visitors to first workspace creation.",
+        "지원 기기 목록과 브라우저에서 바로 열기 버튼을 두면 다운로드 페이지 방문자가 첫 워크스페이스 생성까지 더 많이 간다."
+      ],
+      "test": [
+        "Download page variant with a platform list and browser option against the current page, 14 days, 50/50.",
+        "지원 기기 목록과 브라우저 열기 옵션을 넣은 다운로드 페이지와 현재 페이지를 14일 동안 50대 50으로 비교한다."
+      ],
+      "kpi": [
+        "workspace_created rate per download page session.",
+        "다운로드 페이지 세션당 워크스페이스 생성률."
+      ],
+      "guardrail": [
+        "Desktop download clicks must not drop against control.",
+        "대조군보다 데스크톱 다운로드 클릭이 줄면 안 된다."
+      ],
+      "evidence": {
+        "audit": [
+          "downloads-page",
+          "platform-support"
+        ],
+        "reviewTopics": [
+          "platform availability",
+          "windows",
+          "mac"
+        ],
+        "pages": [
+          0,
+          4
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Paper brand",
+        "페이퍼 브랜드"
+      ],
+      "color": "#50627e",
+      "match": "paper\\.design|paper\\s+design|paper\\s+mcp|paper\\s+desktop|페이퍼"
+    },
+    {
+      "id": "competitor",
+      "name": [
+        "Figma and rivals",
+        "피그마와 경쟁 도구"
+      ],
+      "color": "#c2554f",
+      "match": "figma|pencil|framer|webflow|sketch|penpot|alternative"
+    },
+    {
+      "id": "agent",
+      "name": [
+        "Agents and MCP",
+        "에이전트와 MCP"
+      ],
+      "color": "#7a5ea8",
+      "match": "\\bmcp\\b|ai agent|agentic|coding agent|claude code|cursor|codex"
+    },
+    {
+      "id": "webnative",
+      "name": [
+        "Design to code",
+        "디자인에서 코드로"
+      ],
+      "color": "#4f7f8f",
+      "match": "html\\s*css|html and css|design to code|css canvas|web native|design tokens|component"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing and free plan",
+        "가격과 무료 요금제"
+      ],
+      "color": "#9a7b30",
+      "match": "pricing|price|free plan|per editor|cost|cheaper|\\bpro\\b"
+    },
+    {
+      "id": "community",
+      "name": [
+        "Reviews and community",
+        "후기와 커뮤니티"
+      ],
+      "color": "#6b7a8f",
+      "match": "reddit|review|show hn|launch|vs\\b|opinion"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#8a8f98",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "competitor",
+    "agent",
+    "webnative",
+    "pricing",
+    "community",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

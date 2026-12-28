@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-28",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/paper-design",
+  "crosscheck": "https://www.similarweb.com/website/paper.design/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 610797,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 557230,
+      "mom": -8.77
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      49.5
+    ],
+    [
+      "Search",
+      "검색",
+      22.9
+    ],
+    [
+      "Social",
+      "소셜",
+      16.3
+    ],
+    [
+      "Referrals",
+      "추천",
+      7.8
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1.2
+    ],
+    [
+      "Email",
+      "이메일",
+      1.2
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0.9
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0.1
+    ],
+    [
+      "Affiliate",
+      "어필리에이트",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      31.5
+    ],
+    [
+      "India",
+      "인도",
+      9.4
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      5.7
+    ],
+    [
+      "Brazil",
+      "브라질",
+      5
+    ],
+    [
+      "Canada",
+      "캐나다",
+      4.6
+    ],
+    [
+      "Others",
+      "기타",
+      43.8
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 149,
+    "pagesPerVisit": 2.89,
+    "bounceRate": 48.66
+  },
+  "funnelSource": "https://paper.design/careers/marketing",
+  "terms": "https://paper.design/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/paper.design/overview/"
+  },
+  "targets": {
+    "visits": 750000,
+    "bounceRate": 36,
+    "referralAI": 14
+  },
+  "baselineVisits": 557230
+}

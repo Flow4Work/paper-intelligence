@@ -1,0 +1,20 @@
+{
+  "brand": "Paper",
+  "domain": "paper.design",
+  "markets": [
+    "US"
+  ],
+  "jobRole": "Marketing at Paper",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-27T16:19:21.672Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

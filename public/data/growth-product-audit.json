@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-28",
+  "source": "https://paper.design",
+  "sourceRead": "2026-12-28T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 1000,
+  "perkOpens": 15,
+  "registeredUsers": 1000,
+  "livePerks": 11,
+  "monthlyVisitors": 557230,
+  "monthlyOpens": 0,
+  "catalogueCount": 7,
+  "top": [
+    [
+      "paper",
+      191700
+    ],
+    [
+      "paper design",
+      28490
+    ],
+    [
+      "paper mcp",
+      19110
+    ],
+    [
+      "paper ai",
+      11450
+    ],
+    [
+      "paper design tool",
+      2730
+    ]
+  ],
+  "issues": [
+    {
+      "id": "pricing-annual-only-cta",
+      "severity": "high",
+      "url": "https://paper.design/pricing",
+      "title": "Pro checkout on the pricing page only offers the yearly plan — there is no monthly path",
+      "titleKo": "요금제 페이지의 Pro 결제 버튼이 연간 플랜으로만 연결되고 월간 옵션이 없다",
+      "reproduce": "Open https://paper.design/pricing logged out and check the 'get Paper Pro' button's link.",
+      "reproduceKo": "로그아웃 상태에서 https://paper.design/pricing 를 열고 'get Paper Pro' 버튼의 링크를 확인한다.",
+      "observed": "The Pro card reads '$20 $16 per editor/month — yearly billing (save 20%)' and its single CTA 'get Paper Pro' points to https://app.paper.design/purchase?priceKey=pro_yearly. The page contains no monthly priceKey, no billing-period toggle and no 'monthly' text.",
+      "observedKo": "Pro 카드는 '$20 $16 per editor/month — yearly billing (save 20%)'로 표시되고, 유일한 CTA 'get Paper Pro'는 https://app.paper.design/purchase?priceKey=pro_yearly 로 연결된다. 페이지 어디에도 월간 priceKey, 월간/연간 전환 스위치, 'monthly' 문구가 없다.",
+      "impact": "A visitor who wants monthly billing has no visible way to buy it, and the $20 monthly price is displayed but not purchasable, so the first paid step is an annual commitment they did not choose.",
+      "impactKo": "월간 결제를 원하는 방문자는 구매 경로가 보이지 않고, 화면에 표시된 $20 월간 가격은 결제할 수 없어 첫 유료 전환이 본인이 선택하지 않은 연간 약정이 된다.",
+      "recommendation": "Add a monthly/yearly segmented control on the Pro card with both checkout links (pro_monthly / pro_yearly) and label the $20 price 'billed monthly'.",
+      "recommendationKo": "Pro 카드에 월간/연간 전환 스위치를 두고 두 결제 링크(pro_monthly / pro_yearly)를 연결하며, $20 가격 옆에 'billed monthly' 라벨을 붙인다.",
+      "screenshot": null
+    },
+    {
+      "id": "pricing-vague-limits",
+      "severity": "medium",
+      "url": "https://paper.design/pricing",
+      "title": "Plan limits are vague and there is no comparison table or FAQ",
+      "titleKo": "플랜 한도가 모호하고 기능 비교표·FAQ가 없다",
+      "reproduce": "Open https://paper.design/pricing and read the Free and Pro bullets; search the page for 'FAQ'.",
+      "reproduceKo": "https://paper.design/pricing 를 열어 Free·Pro 항목을 읽고 페이지에서 'FAQ'를 찾아본다.",
+      "observed": "Free says 'Limited image generation' and '25 MB max image size'; Pro says '100x more image gen per week' and '1M/week MCP tool calls' versus Free's '100/week'. No actual image-generation count is published for either tier, there is no feature comparison table, no FAQ text appears on the page, and Organizations shows 'contact us' with no price or seat minimum.",
+      "observedKo": "Free는 'Limited image generation', '25 MB max image size'라고만 하고, Pro는 '100x more image gen per week', Free의 '100/week' 대비 '1M/week MCP tool calls'라고 적는다. 두 플랜 모두 실제 이미지 생성 횟수가 없고 기능 비교표와 FAQ 문구가 페이지에 없으며, Organizations는 가격·최소 좌석 없이 'contact us'만 있다.",
+      "impact": "Buyers comparing free tiers with Figma or Framer cannot quantify what they get, and 'MCP tool calls' is an unfamiliar unit with no explanation or docs link on the plan cards.",
+      "impactKo": "Figma·Framer의 무료 플랜과 비교하는 구매자는 무엇을 얼마나 받는지 가늠할 수 없고, 'MCP tool calls'는 플랜 카드에 설명이나 문서 링크가 없는 낯선 단위다.",
+      "recommendation": "Publish concrete per-tier numbers in a comparison table plus a short FAQ (What counts as an MCP tool call? What are the actual image-generation limits? Is there a seat minimum for Organizations?).",
+      "recommendationKo": "티어별 실제 수치를 비교표로 공개하고 짧은 FAQ(MCP tool call의 기준은? 실제 이미지 생성 한도는? Organizations 최소 좌석은?)를 붙인다.",
+      "screenshot": null
+    },
+    {
+      "id": "downloads-no-intel-mac",
+      "severity": "medium",
+      "url": "https://paper.design/downloads",
+      "title": "Desktop downloads list macOS (ARM) only — no macOS Intel build or system requirements",
+      "titleKo": "데스크톱 다운로드에 macOS(ARM)만 있고 인텔 맥 빌드·시스템 요구사항이 없다",
+      "reproduce": "Open https://paper.design/downloads and read the 'Paper Desktop' download options; then read the November 2026 entry of https://paper.design/build-log.",
+      "reproduceKo": "https://paper.design/downloads 에서 'Paper Desktop' 다운로드 항목을 확인하고, 이어서 https://paper.design/build-log 의 2026년 11월 항목을 읽는다.",
+      "observed": "Paper Desktop v0.5.20 lists Windows (x64), macOS (ARM) and Linux AppImage/Deb/RPM (x64 and ARM) — no macOS Intel download. The November 2026 build-log entry for Remote MCP explicitly lists 'on an Intel Mac' as a situation it solves. The downloads page states no OS version or hardware requirement.",
+      "observedKo": "Paper Desktop v0.5.20은 Windows(x64), macOS(ARM), Linux AppImage/Deb/RPM(x64·ARM)만 제공하고 macOS 인텔 빌드는 없다. 2026년 11월 빌드 로그의 Remote MCP 항목은 '인텔 맥에서' 사용하는 경우를 해결 사례로 명시한다. 다운로드 페이지에는 OS 버전이나 하드웨어 요구사항이 없다.",
+      "impact": "Intel Mac users cannot install the desktop app, which is how the local MCP server that connects agents to Paper is started, and the page does not tell them the remote MCP fallback exists.",
+      "impactKo": "인텔 맥 사용자는 데스크톱 앱을 설치할 수 없고, 이 앱이 에이전트를 Paper에 연결하는 로컬 MCP 서버의 시작점이다. 페이지는 원격 MCP라는 대안도 안내하지 않는다.",
+      "recommendation": "Show system requirements on the downloads page ('macOS 13+, Apple Silicon'), and on the macOS tile offer the remote MCP endpoint https://mcp.paper.design as the Intel Mac / Chromebook path.",
+      "recommendationKo": "다운로드 페이지에 'macOS 13+, Apple Silicon' 같은 시스템 요구사항을 적고, macOS 항목에서 인텔 맥·크롬북용 대안으로 원격 MCP 주소 https://mcp.paper.design 을 안내한다.",
+      "screenshot": null
+    },
+    {
+      "id": "careers-location-ambiguous",
+      "severity": "medium",
+      "url": "https://paper.design/careers/marketing",
+      "title": "Marketing role reads 'open SF Remote' with no salary, timezone or benefits detail and email-only application",
+      "titleKo": "마케팅 공고가 'open SF Remote'로만 표시되고 급여·시간대·복지 정보 없이 이메일 지원만 받는다",
+      "reproduce": "Open https://paper.design/careers/marketing (posted Nov 3, 2026) and read the header meta line, 'What we offer' and 'Application'.",
+      "reproduceKo": "https://paper.design/careers/marketing (2026년 11월 3일 게시)를 열어 상단 메타 라인, 'What we offer', 'Application' 항목을 읽는다.",
+      "observed": "The meta line reads 'open SF Remote'. The body says the team is 'fully remote with team members across the Americas, Europe, and Australia' and 'We're opening an optional San Francisco HQ', but no timezone overlap, salary range or benefits are stated (only 'meaningful equity'). The application section only says 'Send us a few short bullet points... join@paper.design' with no form or link.",
+      "observedKo": "상단 메타 라인은 'open SF Remote'다. 본문에는 '미주·유럽·호주에 팀원이 있는 완전 원격'이며 '샌프란시스코 본사는 선택 사항으로 연다'고 하지만 시간대 겹침, 급여 범위, 복지(유의미한 지분 외)는 없다. 지원 항목은 '짧은 불릿 몇 개를 join@paper.design 으로 보내라'는 문장뿐이고 지원 폼이나 링크가 없다.",
+      "impact": "Candidates in Europe or Australia cannot tell if they qualify, and an unspecified salary band plus an email-only step raises friction for the exact hire who must build reporting and attribution.",
+      "impactKo": "유럽·호주 지원자는 자격이 되는지 판단할 수 없고, 급여 범위 미표기와 이메일 지원만 요구하는 방식은 리포팅·어트리뷰션을 맡을 지원자의 지원 장벽을 높인다.",
+      "recommendation": "Split the meta line into explicit fields (Location: Remote, global · SF optional), add a compensation range and timezone overlap, and provide a short 3-field application form with email as a fallback.",
+      "recommendationKo": "메타 라인을 'Location: Remote, global · SF optional'처럼 항목으로 나누고 급여 범위와 시간대 겹침 조건을 추가하며, 3개 필드짜리 짧은 지원 폼을 두고 이메일은 대체 경로로 남긴다.",
+      "screenshot": null
+    },
+    {
+      "id": "home-logos-unlinked",
+      "severity": "low",
+      "url": "https://paper.design",
+      "title": "Customer logo wall is unlinked with empty alt text and no public case studies",
+      "titleKo": "고객 로고가 링크·대체텍스트 없이 나열되고 공개 고객 사례가 없다",
+      "reproduce": "Open https://paper.design, scroll to 'used in production by designers at', and check the sitemap.xml for any customer or case-study page.",
+      "reproduceKo": "https://paper.design 를 열어 'used in production by designers at' 구역까지 스크롤하고, sitemap.xml에 고객·사례 페이지가 있는지 확인한다.",
+      "observed": "11 logos (Ramp, Vercel, Perplexity, Lovable, PostHog, Mintlify, Harvey, Tailwind, Zed, Attio, Quartr) render with alt=\"\" and no wrapping link. The only customer names written in text are on the marketing job page ('Ramp, Lovable, and Harvey'). Neither the navigation, the footer, nor sitemap.xml contains a customers or case-study page.",
+      "observedKo": "11개 로고(Ramp, Vercel, Perplexity, Lovable, PostHog, Mintlify, Harvey, Tailwind, Zed, Attio, Quartr)가 alt=\"\"에 링크 없이 이미지로만 표시된다. 텍스트로 고객명이 적힌 곳은 마케팅 채용 페이지('Ramp, Lovable, and Harvey')뿐이고, 내비게이션·푸터·sitemap.xml 어디에도 고객·사례 페이지가 없다.",
+      "impact": "A visitor cannot click through to verify what those teams use Paper for, and the marketing hire's brief includes owning customer case studies that have no public home yet.",
+      "impactKo": "방문자는 로고를 클릭해 해당 팀이 Paper를 어떻게 쓰는지 확인할 수 없고, 마케팅 담당자가 맡게 될 고객 사례 콘텐츠가 공개될 자리도 아직 없다.",
+      "recommendation": "Link each logo to a short story page or a /customers index, add descriptive alt text, and publish two or three case studies as the proof layer for paid and launch campaigns.",
+      "recommendationKo": "각 로고를 짧은 고객 이야기 페이지나 /customers 인덱스로 연결하고 설명형 대체텍스트를 넣으며, 유료·런치 캠페인의 증거로 쓸 사례 2~3건을 공개한다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "paying teams",
+      "labelKo": "유료 사용 팀",
+      "display": "Thousands",
+      "value": 1000,
+      "sourceUrl": "https://paper.design/careers/marketing",
+      "quote": "Thousands of teams now pay for Paper."
+    },
+    {
+      "label": "team size",
+      "labelKo": "팀 규모",
+      "display": "15",
+      "value": 15,
+      "sourceUrl": "https://paper.design/careers/marketing",
+      "quote": "right now, it's just 15 of us."
+    },
+    {
+      "label": "design teams in production lineup",
+      "labelKo": "실사용 디자인 팀(로고)",
+      "display": "11 teams",
+      "value": 11,
+      "sourceUrl": "https://paper.design",
+      "quote": "used in production by designers at — 11 logos: Ramp, Vercel, Perplexity, Lovable, PostHog, Mintlify, Harvey, Tailwind, Zed, Attio, Quartr"
+    },
+    {
+      "label": "MCP agents with setup in docs",
+      "labelKo": "MCP 연동 에이전트",
+      "display": "9 agents",
+      "value": 9,
+      "sourceUrl": "https://paper.design/docs/mcp",
+      "quote": "Claude, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, VS Code, fx, Command Code (plus 'Other agents' via manual stdio config)"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "paying teams",
+    "registeredUsersKo": "유료 사용 팀",
+    "perkOpensEn": "team size",
+    "perkOpensKo": "팀 규모",
+    "livePerksEn": "design teams in production lineup",
+    "livePerksKo": "실사용 디자인 팀(로고)",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

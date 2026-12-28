@@ -1,0 +1,1804 @@
+{
+  "reviews": [
+    {
+      "id": "rd-1yeg1pk",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sad to leave, but thanks for the ride",
+      "titleI18n": [
+        "Sad to leave, but thanks for the ride",
+        "떠나게 되어 아쉽지만, 잘 있어요"
+      ],
+      "summary": [
+        "A long-time user says the free tier now runs out before a first mockup can be finished, forcing a switch.",
+        "오래 써온 사용자가 이제는 첫 목업도 끝내기 전에 무료 한도가 소진돼 다른 도구로 갈아타야 한다고 말한다."
+      ],
+      "text": "A long-time user says the free tier now runs out before a first mockup can be finished, forcing a switch.",
+      "topic": "pricing",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1yeg1pk/sad_to_leave_but_thanks_for_the_ride/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1yeg1pk/sad_to_leave_but_thanks_for_the_ride/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1yn3jd6",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Any plans to make Paper available on Windows Arm64?",
+      "titleI18n": [
+        "Any plans to make Paper available on Windows Arm64?",
+        "Windows Arm64용 Paper 출시 계획이 있나요?"
+      ],
+      "summary": [
+        "A user asks whether Paper will support Windows on Arm64.",
+        "사용자가 Windows Arm64 지원 계획이 있는지 묻는다."
+      ],
+      "text": "A user asks whether Paper will support Windows on Arm64.",
+      "topic": "eligibility",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1yn3jd6/any_plans_to_make_paper_available_on_windows_arm64/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1yn3jd6/any_plans_to_make_paper_available_on_windows_arm64/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1ybj41f",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-12-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "What's the best workflow for Paper especially for someone who likes to design stuff manually and uses AI in the post-process?",
+      "titleI18n": [
+        "What's the best workflow for Paper especially for someone who likes to design stuff manually and uses AI in the post-process?",
+        "수작업 디자인을 즐기고 AI를 후처리로 쓰는 사람에게 Paper의 최적 워크플로는?"
+      ],
+      "summary": [
+        "A Figma user who designs manually before using AI asks how to move a hand-crafted canvas workflow to Paper.",
+        "AI 전에 손으로 디자인하는 Figma 사용자가 수작업 캔버스 워크플로를 Paper로 옮기는 방법을 묻는다."
+      ],
+      "text": "A Figma user who designs manually before using AI asks how to move a hand-crafted canvas workflow to Paper.",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1ybj41f/whats_the_best_workflow_for_paper_especially_for/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1ybj41f/whats_the_best_workflow_for_paper_especially_for/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1ya6q30",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "paper for iOS dev?",
+      "titleI18n": [
+        "paper for iOS dev?",
+        "iOS 개발에도 paper를 쓸 수 있나요?"
+      ],
+      "summary": [
+        "A prospective user asks whether Paper works well for iOS development through MCP, noting Figma MCP returns Tailwind.",
+        "예비 사용자가 Figma MCP가 Tailwind를 뱉는 상황에서 Paper가 MCP로 iOS 개발에 적합한지 묻는다."
+      ],
+      "text": "A prospective user asks whether Paper works well for iOS development through MCP, noting Figma MCP returns Tailwind.",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1ya6q30/paper_for_ios_dev/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1ya6q30/paper_for_ios_dev/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1xruhi8",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Team told to stop using Paper since it doesn't pass our full security review. (We're devastated!) Any timeline on SOC1 and SOC2 certification?",
+      "titleI18n": [
+        "Team told to stop using Paper since it doesn't pass our full security review. (We're devastated!) Any timeline on SOC1 and SOC2 certification?",
+        "보안 심사를 통과하지 못해 Paper 사용을 중단하라는 지시를 받았습니다. (너무 슬퍼요!) SOC1·SOC2 인증 일정이 있나요?"
+      ],
+      "summary": [
+        "A healthcare startup team loved Paper's speed (about 30% productivity gain) but was told to return to Figma until it holds SOC 1/2 certification.",
+        "헬스케어 스타트업 팀은 Paper의 속도(생산성 약 30% 향상)를 좋아했지만 SOC 1/2 인증을 받을 때까지 Figma로 돌아가라는 지시를 받았다."
+      ],
+      "text": "A healthcare startup team loved Paper's speed (about 30% productivity gain) but was told to return to Figma until it holds SOC 1/2 certification.",
+      "topic": "trust",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1xruhi8/team_told_to_stop_using_paper_since_it_doesnt/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1xruhi8/team_told_to_stop_using_paper_since_it_doesnt/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1xnzllm",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 1,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Roadmap for essential design features?",
+      "titleI18n": [
+        "Roadmap for essential design features?",
+        "핵심 디자인 기능 로드맵은?"
+      ],
+      "summary": [
+        "A Pro-plan team lists missing basics (masks, text styles, reliable vector editing, components, mirroring) and says Paper is slightly nicer with an agent but far worse in every other way, so it is not worth it yet.",
+        "Pro 요금제 팀이 마스크, 텍스트 스타일, 안정적인 벡터 편집, 컴포넌트, 미러링 등 기본 기능이 빠졌다며, 에이전트와 쓸 때는 조금 낫지만 그 외에는 훨씬 못해 아직 가치가 없다고 말한다."
+      ],
+      "text": "A Pro-plan team lists missing basics (masks, text styles, reliable vector editing, components, mirroring) and says Paper is slightly nicer with an agent but far worse in every other way, so it is not worth it yet.",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1xnzllm/roadmap_for_essential_design_features/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1xnzllm/roadmap_for_essential_design_features/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1x6p14h",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Annoying outline around any path I create in paper unlike in figma",
+      "titleI18n": [
+        "Annoying outline around any path I create in paper unlike in figma",
+        "Figma와 달리 paper에서 만든 모든 패스에 거슬리는 외곽선이 생깁니다"
+      ],
+      "summary": [
+        "A user complains that every path created with the pen tool gets an annoying bounding outline and wants it to behave like Figma.",
+        "사용자가 펜 도구로 만든 패스마다 거슬리는 외곽 박스가 생겨 Figma처럼 동작하길 바란다고 불평한다."
+      ],
+      "text": "A user complains that every path created with the pen tool gets an annoying bounding outline and wants it to behave like Figma.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x6p14h/annoying_outline_around_any_path_i_create_in/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1x6p14h/annoying_outline_around_any_path_i_create_in/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1x5ksgz",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-10-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Any updates on an intel mac version or web mcp?",
+      "titleI18n": [
+        "Any updates on an intel mac version or web mcp?",
+        "Intel Mac 버전이나 웹 MCP 소식이 있나요?"
+      ],
+      "summary": [
+        "A would-be user is blocked because there is no Intel Mac build and no way to connect agents to the browser version.",
+        "Intel Mac 빌드가 없고 브라우저 버전에 에이전트를 연결할 방법도 없어 사용을 시작하지 못하고 있다고 말한다."
+      ],
+      "text": "A would-be user is blocked because there is no Intel Mac build and no way to connect agents to the browser version.",
+      "topic": "eligibility",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x5ksgz/any_updates_on_an_intel_mac_version_or_web_mcp/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1x5ksgz/any_updates_on_an_intel_mac_version_or_web_mcp/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1x1b9ii",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-10-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Can you please share some good tutorial on using paper? I would like to learn to use it without an agent before i connect it to claude.",
+      "titleI18n": [
+        "Can you please share some good tutorial on using paper? I would like to learn to use it without an agent before i connect it to claude.",
+        "paper 사용법을 알려주는 좋은 튜토리얼이 있나요? Claude와 연결하기 전에 에이전트 없이 써보고 싶습니다."
+      ],
+      "summary": [
+        "A new user can only find short single-feature tutorials and asks for a zero-to-hero guide to learning Paper without an agent.",
+        "신규 사용자가 짧은 단편 튜토리얼만 찾았고, 에이전트 없이 배우는 처음부터 끝까지의 가이드를 요청한다."
+      ],
+      "text": "A new user can only find short single-feature tutorials and asks for a zero-to-hero guide to learning Paper without an agent.",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x1b9ii/can_you_please_share_some_good_tutorial_on_using/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1x1b9ii/can_you_please_share_some_good_tutorial_on_using/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1x0yjwf",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-10-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Please add components to Paper",
+      "titleI18n": [
+        "Please add components to Paper",
+        "Paper에 컴포넌트를 추가해 주세요"
+      ],
+      "summary": [
+        "A designer using Paper for company UI/UX flows says variants start drifting without a component system and asks for a Framer-like solution.",
+        "회사 UI/UX 플로우를 Paper로 그리는 디자이너가 컴포넌트 시스템이 없어 변형이 어긋난다며 Framer 같은 기능을 요청한다."
+      ],
+      "text": "A designer using Paper for company UI/UX flows says variants start drifting without a component system and asks for a Framer-like solution.",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x0yjwf/please_add_components_to_paper/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1x0yjwf/please_add_components_to_paper/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1wwloiq",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-10-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Is paper down? 3.10.2026?",
+      "titleI18n": [
+        "Is paper down? 3.10.2026?",
+        "paper 다운됐나요? 2026년 10월 3일?"
+      ],
+      "summary": [
+        "A user reports Paper appears to be down and asks other users to confirm.",
+        "사용자가 Paper가 다운된 것 같다며 다른 사용자에게 확인을 요청한다."
+      ],
+      "text": "A user reports Paper appears to be down and asks other users to confirm.",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wwloiq/is_paper_down_3102026/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1wwloiq/is_paper_down_3102026/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1wtm566",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-09-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Why no lower outline thickness than 1?",
+      "titleI18n": [
+        "Why no lower outline thickness than 1?",
+        "외곽선 두께를 1보다 얇게 설정할 수 없는 이유는?"
+      ],
+      "summary": [
+        "A new user cannot set outline thickness below 1 (wanted 0.6) and finds the setting has no effect.",
+        "신규 사용자가 외곽선 두께를 0.6으로 낮추고 싶지만 1 아래로는 설정해도 반영되지 않는다고 말한다."
+      ],
+      "text": "A new user cannot set outline thickness below 1 (wanted 0.6) and finds the setting has no effect.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wtm566/why_no_lower_outline_thickness_than_1/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1wtm566/why_no_lower_outline_thickness_than_1/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1wsct7p",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Components in Paper?",
+      "titleI18n": [
+        "Components in Paper?",
+        "Paper에 컴포넌트는 언제쯤?"
+      ],
+      "summary": [
+        "A new user is delighted with how Paper works with Claude but finds the lack of reusable components painful and asks for a release date.",
+        "신규 사용자가 Claude와의 연동에 만족하면서도 재사용 가능한 컴포넌트가 없어 불편하다며 출시 시점을 묻는다."
+      ],
+      "text": "A new user is delighted with how Paper works with Claude but finds the lack of reusable components painful and asks for a release date.",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wsct7p/components_in_paper/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1wsct7p/components_in_paper/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1wk58b9",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 1,
+      "date": "2026-09-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Is paper down?",
+      "titleI18n": [
+        "Is paper down?",
+        "paper 다운됐나요?"
+      ],
+      "summary": [
+        "A user was logged out at work and gets only an internal error message when trying to sign back in.",
+        "직장에서 로그아웃된 뒤 다시 로그인하려 하면 내부 오류 메시지만 뜬다고 보고한다."
+      ],
+      "text": "A user was logged out at work and gets only an internal error message when trying to sign back in.",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wk58b9/is_paper_down/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1wk58b9/is_paper_down/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1wi0yf6",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-09-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Need @people tag in comments",
+      "titleI18n": [
+        "Need @people tag in comments",
+        "댓글에서 @people 태그 기능이 필요합니다"
+      ],
+      "summary": [
+        "A user asks for coworker mentions, inline formatting and less truncation in comments.",
+        "사용자가 댓글에서 동료 멘션, 인라인 서식, 긴 댓글 말줄임 개선을 요청한다."
+      ],
+      "text": "A user asks for coworker mentions, inline formatting and less truncation in comments.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wi0yf6/need_people_tag_in_comments/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1wi0yf6/need_people_tag_in_comments/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1wgsmxv",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-09-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Trouble Hugging Element",
+      "titleI18n": [
+        "Trouble Hugging Element",
+        "요소 허그(fit)가 안 됩니다"
+      ],
+      "summary": [
+        "A user cannot make a parent hug its children even with fit set, leaving more than 8px of gap.",
+        "사용자가 fit으로 설정해도 부모가 자식을 감싸지 않고 8px 이상 여백이 남는다고 말한다."
+      ],
+      "text": "A user cannot make a parent hug its children even with fit set, leaving more than 8px of gap.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wgsmxv/trouble_hugging_element/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1wgsmxv/trouble_hugging_element/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1w9ys35",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-09-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Lag while working zoomed",
+      "titleI18n": [
+        "Lag while working zoomed",
+        "확대 작업 시 심한 렉"
+      ],
+      "summary": [
+        "A user migrating designs to Paper reports unworkable lag when zoomed in on files with a few SVGs.",
+        "디자인을 Paper로 옮기려는 사용자가 SVG 몇 개만 있어도 확대하면 쓸 수 없을 만큼 렉이 심하다고 보고한다."
+      ],
+      "text": "A user migrating designs to Paper reports unworkable lag when zoomed in on files with a few SVGs.",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1w9ys35/lag_while_working_zoomed/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1w9ys35/lag_while_working_zoomed/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1w95ang",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-09-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Support for bolding a single word in a text box",
+      "titleI18n": [
+        "Support for bolding a single word in a text box",
+        "텍스트 박스에서 단어 하나만 굵게 하는 기능"
+      ],
+      "summary": [
+        "A user says the inability to bold a single word or character is the main reason they are still on Figma.",
+        "사용자가 단어나 글자 하나만 굵게 못 하는 것이 아직 Figma에 남아 있는 주된 이유라고 말한다."
+      ],
+      "text": "A user says the inability to bold a single word or character is the main reason they are still on Figma.",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1w95ang/support_for_bolding_a_single_word_in_a_text_box/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1w95ang/support_for_bolding_a_single_word_in_a_text_box/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1w1d8l0",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 4,
+      "date": "2026-08-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paper.design Feedback",
+      "titleI18n": [
+        "Paper.design Feedback",
+        "Paper.design 피드백"
+      ],
+      "summary": [
+        "An agency that switched to the paid plan and dropped Figma praises Paper for agentic workflows but says client permissions and a FigJam-style whiteboard are still missing.",
+        "유료로 전환하고 Figma를 버린 에이전시가 에이전트 워크플로에서 Paper를 칭찬하면서도 클라이언트 권한과 FigJam 같은 화이트보드가 아직 없다고 말한다."
+      ],
+      "text": "An agency that switched to the paid plan and dropped Figma praises Paper for agentic workflows but says client permissions and a FigJam-style whiteboard are still missing.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1w1d8l0/paperdesign_feedback/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1w1d8l0/paperdesign_feedback/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1vx4d6j",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-08-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Image generation image reference",
+      "titleI18n": [
+        "Image generation image reference",
+        "이미지 생성 시 참조 이미지 기능"
+      ],
+      "summary": [
+        "A user asks whether an uploaded image can be used as a reference for Paper's image generation.",
+        "업로드한 이미지를 Paper 이미지 생성의 참조로 쓸 수 있는지 묻는다."
+      ],
+      "text": "A user asks whether an uploaded image can be used as a reference for Paper's image generation.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vx4d6j/image_generation_image_reference/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1vx4d6j/image_generation_image_reference/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1vv66zh",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-08-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "what is paper?",
+      "titleI18n": [
+        "what is paper?",
+        "paper가 뭐예요?"
+      ],
+      "summary": [
+        "A newcomer cannot figure out what Paper does, whether Figma files transfer, or how it helps, and finds few good tutorials.",
+        "처음 온 사용자가 Paper가 무엇을 하는지, Figma 파일을 옮길 수 있는지, 어떤 도움이 되는지 이해하지 못하고 마땅한 튜토리얼도 없다고 말한다."
+      ],
+      "text": "A newcomer cannot figure out what Paper does, whether Figma files transfer, or how it helps, and finds few good tutorials.",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vv66zh/what_is_paper/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1vv66zh/what_is_paper/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1vqka4f",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-08-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My manager is asking us to use Paper Design for Dev Hand-off, not just design files but also useable code for production. What do i do?!?",
+      "titleI18n": [
+        "My manager is asking us to use Paper Design for Dev Hand-off, not just design files but also useable code for production. What do i do?!?",
+        "매니저가 디자인 파일뿐 아니라 프로덕션에 쓸 수 있는 코드까지 Paper Design으로 dev 핸드오프하라고 합니다. 어떻게 해야 하나요?!?"
+      ],
+      "summary": [
+        "A designer asks for help because management expects production-usable code from Paper hand-off without any design system or tokens in place.",
+        "디자인 시스템이나 토큰 없이 Paper 핸드오프로 곧바로 쓸 수 있는 코드를 내야 하는 상황이라며 도움을 청한다."
+      ],
+      "text": "A designer asks for help because management expects production-usable code from Paper hand-off without any design system or tokens in place.",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vqka4f/my_manager_is_asking_us_to_use_paper_design_for/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1vqka4f/my_manager_is_asking_us_to_use_paper_design_for/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1vna9rb",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-08-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Why archive and not delete?",
+      "titleI18n": [
+        "Why archive and not delete?",
+        "삭제 대신 보관만 되는 이유는?"
+      ],
+      "summary": [
+        "A user asks why old boards and files can only be archived and never permanently deleted.",
+        "오래된 보드와 파일을 영구 삭제할 수 없고 보관만 되는 이유를 묻는다."
+      ],
+      "text": "A user asks why old boards and files can only be archived and never permanently deleted.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vna9rb/why_archive_and_not_delete/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1vna9rb/why_archive_and_not_delete/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1vkgxu5",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-08-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Estimate Usage Limits?",
+      "titleI18n": [
+        "Estimate Usage Limits?",
+        "사용량 한도를 가늠하고 싶습니다"
+      ],
+      "summary": [
+        "A first-time tester hit the free MCP limit within four minutes and wants to know how Pro usage limits actually work before upgrading.",
+        "첫 테스트에서 4분 만에 무료 MCP 한도에 걸린 사용자가 Pro로 올리기 전에 실제 사용량 한도가 어떻게 되는지 알고 싶다고 말한다."
+      ],
+      "text": "A first-time tester hit the free MCP limit within four minutes and wants to know how Pro usage limits actually work before upgrading.",
+      "topic": "pricing",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vkgxu5/estimate_usage_limits/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1vkgxu5/estimate_usage_limits/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1vjds3b",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-08-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Website to Paper, taking too long?",
+      "titleI18n": [
+        "Website to Paper, taking too long?",
+        "웹사이트를 Paper로 옮기는데 너무 오래 걸리나요?"
+      ],
+      "summary": [
+        "A new user found importing a simple contact page took a very long time and asks whether that is normal.",
+        "간단한 문의 페이지를 가져오는 데 너무 오래 걸려서 이게 정상인지 묻는다."
+      ],
+      "text": "A new user found importing a simple contact page took a very long time and asks whether that is normal.",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vjds3b/website_to_paper_taking_too_long/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1vjds3b/website_to_paper_taking_too_long/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1uy326k",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 4,
+      "date": "2026-07-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paper Feedback",
+      "titleI18n": [
+        "Paper Feedback",
+        "Paper 피드백"
+      ],
+      "summary": [
+        "A designer-engineer calls Paper the most exciting design tool in years for bridging code and design, but asks for basic drawing tools, a simpler link-based handoff and commenting.",
+        "디자이너 출신 엔지니어가 코드와 디자인을 잇는 Paper를 오랜만에 가장 흥미로운 도구라 칭찬하면서도 기본 도형 도구, 링크 기반 핸드오프, 댓글 기능을 요청한다."
+      ],
+      "text": "A designer-engineer calls Paper the most exciting design tool in years for bridging code and design, but asks for basic drawing tools, a simpler link-based handoff and commenting.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1uy326k/paper_feedback/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1uy326k/paper_feedback/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1uldghh",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-07-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paper vs Claude Design",
+      "titleI18n": [
+        "Paper vs Claude Design",
+        "Paper와 Claude Design 비교"
+      ],
+      "summary": [
+        "A former fan asks whether anyone still uses Paper now that Claude Design 2.0 is usable for ideation, noting Paper costs more.",
+        "예전 팬이 Claude Design 2.0이 아이디어 탐색에 쓸 만해진 지금도 Paper를 쓰는 사람이 있는지, Paper가 더 비싸다고 지적하며 묻는다."
+      ],
+      "text": "A former fan asks whether anyone still uses Paper now that Claude Design 2.0 is usable for ideation, noting Paper costs more.",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1uldghh/paper_vs_claude_design/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1uldghh/paper_vs_claude_design/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1ul7bl5",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-07-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Am I missing something, how to leave comments/feedback on a design?",
+      "titleI18n": [
+        "Am I missing something, how to leave comments/feedback on a design?",
+        "제가 뭘 놓친 걸까요? 디자인에 댓글/피드백을 남기려면?"
+      ],
+      "summary": [
+        "A new user cannot find any way for a client to leave comments on a shared Paper design other than cursor chat.",
+        "신규 사용자가 커서 채팅 외에는 클라이언트가 공유된 Paper 디자인에 댓글을 남길 방법이 없다고 말한다."
+      ],
+      "text": "A new user cannot find any way for a client to leave comments on a shared Paper design other than cursor chat.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1ul7bl5/am_i_missing_something_how_to_leave/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1ul7bl5/am_i_missing_something_how_to_leave/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1uk6ec9",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-07-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Issues with Claude wanting https?",
+      "titleI18n": [
+        "Issues with Claude wanting https?",
+        "Claude 연결 시 https 주소를 요구하는 문제?"
+      ],
+      "summary": [
+        "A user asks whether others hit a problem where Claude will not accept the Paper connection address without https.",
+        "Claude가 Paper 연결 주소를 https 없이는 받지 않는 문제를 겪는지 다른 사용자에게 묻는다."
+      ],
+      "text": "A user asks whether others hit a problem where Claude will not accept the Paper connection address without https.",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1uk6ec9/issues_with_claude_wanting_https/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1uk6ec9/issues_with_claude_wanting_https/",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "rd-1url29u",
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Reddit",
+      "rating": 3,
+      "date": "2026-07-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "App Store screens",
+      "titleI18n": [
+        "App Store screens",
+        "앱스토어 스크린샷"
+      ],
+      "summary": [
+        "A user asks whether anyone has made App Store screenshots with Claude and Paper.",
+        "Claude와 Paper로 앱스토어 스크린샷을 만들어 본 사람이 있는지 묻는다."
+      ],
+      "text": "A user asks whether anyone has made App Store screenshots with Claude and Paper.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1url29u/app_store_screens/",
+      "listingUrl": "https://www.reddit.com/r/paperdesign/comments/1url29u/app_store_screens/",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/paper.design",
+      "collectedAt": "2026-12-28",
+      "notes": "Page title reads 'Paper Reviews | Be the first to review paper.design'; trustScore 0.0, numberOfReviews 0, no review rows to read (collected 2026-12-28)."
+    },
+    {
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Capterra",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.capterra.com/p/10137530/Paper-Design",
+      "collectedAt": "2026-12-28",
+      "notes": "Capterra listing 'Paper Design' shows overall rating 0.0 based on 0 user reviews. The page itself is Cloudflare-blocked from this machine; figures come from the search-result snapshot retrieved 2026-12-28."
+    },
+    {
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Product Hunt",
+      "rating": 5,
+      "reviewCount": 8,
+      "url": "https://www.producthunt.com/products/paper-5/reviews",
+      "collectedAt": "2026-12-28",
+      "notes": "Product Hunt page shows 5.0 based on 8 reviews (all listed under Founder Reviews), 357 followers. Page is Cloudflare-blocked from this machine; figures come from the search-result snapshot retrieved 2026-12-28, which does not expose review dates, so no Product Hunt review rows were added to reviews[]."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-28",
+  "officialSources": [
+    {
+      "url": "https://paper.design/pricing",
+      "type": "official website"
+    },
+    {
+      "url": "https://paper.design/careers/marketing",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-6b288530bbdafb5ba90bc261",
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "For artists? Yes, scam artists.",
+      "titleI18n": [
+        "For artists? Yes, scam artists.",
+        "예술가용? 아니요, 사기꾼용입니다."
+      ],
+      "summary": [
+        "The reviewer says a canceled and deleted trial account was still charged an hour later, calls the AI the worst they have seen, and reports a bank chargeback.",
+        "체험 계정을 취소·삭제했는데 한 시간 뒤 결제됐다며 AI도 최악이라고 비판하고, 카드사 분쟁으로 돌려받았다고 말한다."
+      ],
+      "text": "The reviewer says a canceled and deleted trial account was still charged an hour later, calls the AI the worst they have seen, and reports a bank chargeback.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b288530bbdafb5ba90bc261",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b288530bbdafb5ba90bc261",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad1e8a1380bf6946c2068ca",
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible billing system and confusing cancellation process",
+      "titleI18n": [
+        "Terrible billing system and confusing cancellation process",
+        "형편없는 결제 시스템과 혼란스러운 해지 절차"
+      ],
+      "summary": [
+        "A second billing problem: after canceling, the reviewer still got a past-due invoice and a locked team with no clear downgrade path; support removed $15 as a 'one-time courtesy'.",
+        "두 번째 결제 문제로, 해지 후에도 미납 청구서와 잠긴 팀이 남아 무료 플랜으로 내리는 길이 없었고 지원이 15달러를 일회성 배려로 지웠다고 말한다."
+      ],
+      "text": "A second billing problem: after canceling, the reviewer still got a past-due invoice and a locked team with no clear downgrade path; support removed $15 as a 'one-time courtesy'.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ad1e8a1380bf6946c2068ca",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad1e8a1380bf6946c2068ca",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aab55ce8e6b406eefbbe852",
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-09-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "In terms of design",
+      "titleI18n": [
+        "In terms of design",
+        "디자인 측면에서는"
+      ],
+      "summary": [
+        "The design and interface are decent, but as work software it is too unstable with very slow loading times; the reviewer asks for a fully local app.",
+        "디자인과 인터페이스는 괜찮지만 업무용 소프트웨어로는 너무 불안정하고 로딩이 매우 느리다며 완전한 로컬 앱을 요청한다."
+      ],
+      "text": "The design and interface are decent, but as work software it is too unstable with very slow loading times; the reviewer asks for a fully local app.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aab55ce8e6b406eefbbe852",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aab55ce8e6b406eefbbe852",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aa1719b315c9a9a2d60b040",
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Their broken AI renders this completely useless",
+      "titleI18n": [
+        "Their broken AI renders this completely useless",
+        "망가진 AI 때문에 완전히 쓸모없어졌습니다"
+      ],
+      "summary": [
+        "The reviewer says Figma's new AI is dysfunctional, existing templates can no longer be accessed, and everything now has to be built from scratch.",
+        "새 AI가 제 기능을 못 하고 기존 템플릿에도 접근할 수 없어 이제는 모든 것을 처음부터 만들어야 한다고 말한다."
+      ],
+      "text": "The reviewer says Figma's new AI is dysfunctional, existing templates can no longer be accessed, and everything now has to be built from scratch.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6aa1719b315c9a9a2d60b040",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa1719b315c9a9a2d60b040",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a92e11be3089a8d1d65c838",
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-08-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Deliberate Errors to use your tokens",
+      "titleI18n": [
+        "Deliberate Errors to use your tokens",
+        "토큰을 쓰게 하려고 일부러 오류를 낸다"
+      ],
+      "summary": [
+        "The reviewer believes the app deliberately fails on simple screens to burn tokens, costing £95 in a month for five small login screens.",
+        "간단한 화면에서 일부러 실패해 토큰을 소모한다고 생각한다며, 작은 로그인 화면 다섯 개에 한 달에 95파운드가 나왔다고 말한다."
+      ],
+      "text": "The reviewer believes the app deliberately fails on simple screens to burn tokens, costing £95 in a month for five small login screens.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a92e11be3089a8d1d65c838",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a92e11be3089a8d1d65c838",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ac78d42fb749d51a5f93bc0",
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They have monopoly over design industry so...",
+      "titleI18n": [
+        "They have monopoly over design industry so...",
+        "디자인 업계를 독점하고 있으니..."
+      ],
+      "summary": [
+        "A long critique saying Figma is slow, overpriced, ships features nobody asked for while neglecting core design, and keeps AI agents inside its own workspace.",
+        "Figma가 느리고 비싸며 아무도 요청하지 않은 기능을 쏟아내면서 핵심 디자인을 소홀히 하고, AI 에이전트를 자사 워크스페이스에 가둔다고 비판한다."
+      ],
+      "text": "A long critique saying Figma is slow, overpriced, ships features nobody asked for while neglecting core design, and keeps AI agents inside its own workspace.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ac78d42fb749d51a5f93bc0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac78d42fb749d51a5f93bc0",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b244d2fbadaaa57ceeec30e",
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I've been working in Framer for about a…",
+      "titleI18n": [
+        "I've been working in Framer for about a…",
+        "Framer를 1년쯤 써봤는데…"
+      ],
+      "summary": [
+        "After a year the reviewer calls Framer a nightmare: identically configured pages render differently, spacing is inconsistent, and published sites differ from the editor.",
+        "1년쯤 쓴 뒤 Framer를 악몽이라고 부르며, 같은 설정의 페이지도 다르게 보이고 간격도 들쭉날쭉하며 게시 결과가 에디터와 다르다고 말한다."
+      ],
+      "text": "After a year the reviewer calls Framer a nightmare: identically configured pages render differently, spacing is inconsistent, and published sites differ from the editor.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b244d2fbadaaa57ceeec30e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b244d2fbadaaa57ceeec30e",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b1cbff15d64d90466b7ba92",
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The AI credits are an INSANE ripoff",
+      "titleI18n": [
+        "The AI credits are an INSANE ripoff",
+        "AI 크레딧은 말도 안 되는 바가지"
+      ],
+      "summary": [
+        "The reviewer says the $16/month AI credits last about 30 seconds.",
+        "월 16달러짜리 AI 크레딧이 30초쯤이면 다 떨어진다고 말한다."
+      ],
+      "text": "The reviewer says the $16/month AI credits last about 30 seconds.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b1cbff15d64d90466b7ba92",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1cbff15d64d90466b7ba92",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b09d0d0af9a318b97af9a89",
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Run away - as fast as you can.",
+      "titleI18n": [
+        "Run away - as fast as you can.",
+        "최대한 빨리 도망치세요."
+      ],
+      "summary": [
+        "The reviewer calls Framer too expensive with a poor AI agent, a dark-pattern downgrade flow, and immediate loss of access after canceling despite paid time remaining.",
+        "Framer가 너무 비싸고 AI 에이전트도 형편없으며, 다크패턴으로 다운그레이드를 막고 해지하자 남은 기간이 있는데도 즉시 접근을 끊었다고 말한다."
+      ],
+      "text": "The reviewer calls Framer too expensive with a poor AI agent, a dark-pattern downgrade flow, and immediate loss of access after canceling despite paid time remaining.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b09d0d0af9a318b97af9a89",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b09d0d0af9a318b97af9a89",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae522b80e2b77cbf92292f0",
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I spent a full day just getting the…",
+      "titleI18n": [
+        "I spent a full day just getting the…",
+        "하루 종일 써서 겨우…"
+      ],
+      "summary": [
+        "The reviewer spent a full day aligning mobile header tabs and calls Framer's responsive controls a confusing mess with unexplained greyed-out options.",
+        "모바일 헤더 탭을 맞추는 데 하루를 다 썼다며, Framer의 반응형 컨트롤이 이유도 없이 비활성화되는 혼란스러운 엉망이라고 말한다."
+      ],
+      "text": "The reviewer spent a full day aligning mobile header tabs and calls Framer's responsive controls a confusing mess with unexplained greyed-out options.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6ae522b80e2b77cbf92292f0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae522b80e2b77cbf92292f0",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ac4dfe328c4b091044d00b6",
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Abysmal value for money",
+      "titleI18n": [
+        "Abysmal value for money",
+        "형편없는 가성비"
+      ],
+      "summary": [
+        "The reviewer says even basic AI agent edits cost hundreds of credits and that a £50/month plan is not enough to make progress.",
+        "간단한 AI 에이전트 수정에도 크레딧이 수백 개씩 들고 월 50파운드 요금제로도 진도를 못 뺀다고 말한다."
+      ],
+      "text": "The reviewer says even basic AI agent edits cost hundreds of credits and that a £50/month plan is not enough to make progress.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ac4dfe328c4b091044d00b6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac4dfe328c4b091044d00b6",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b03ba739e69ed3186047c0a",
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I did not understand why the rating is…",
+      "titleI18n": [
+        "I did not understand why the rating is…",
+        "평점이 왜 이렇게 낮은지 모르겠어요…"
+      ],
+      "summary": [
+        "A positive counterpoint: the reviewer loves Framer and has more than 20 client projects on it.",
+        "반대편 의견으로, Framer를 매우 좋아하고 이미 20개 넘는 고객 프로젝트에 쓰고 있다고 말한다."
+      ],
+      "text": "A positive counterpoint: the reviewer loves Framer and has more than 20 client projects on it.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b03ba739e69ed3186047c0a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b03ba739e69ed3186047c0a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6adf9051f8ddf28e14e6af43",
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-10-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great customer support",
+      "titleI18n": [
+        "Great customer support",
+        "훌륭한 고객 지원"
+      ],
+      "summary": [
+        "After an accidental purchase, support quickly refunded the reviewer, who also praises Framer for no-code website building.",
+        "실수로 결제한 건을 지원이 바로 환불해 줬고, 코딩 없이 웹사이트를 만드는 데도 좋다고 칭찬한다."
+      ],
+      "text": "After an accidental purchase, support quickly refunded the reviewer, who also praises Framer for no-code website building.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6adf9051f8ddf28e14e6af43",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adf9051f8ddf28e14e6af43",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b303a8233883b7380ff5235",
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Good tool, but the billing left me very disappointed",
+      "titleI18n": [
+        "Good tool, but the billing left me very disappointed",
+        "도구는 좋지만 결제 때문에 정말 실망했습니다"
+      ],
+      "summary": [
+        "A paying customer leaving over a €200 renewal: remaining credits were frozen after cancellation, replies came from an AI agent, and compensation was refused.",
+        "월 200유로 갱신을 두고 떠나는 유료 사용자로, 해지 후 남은 크레딧이 동결됐고 AI 상담원이 답했으며 보상도 거절됐다고 말한다."
+      ],
+      "text": "A paying customer leaving over a €200 renewal: remaining credits were frozen after cancellation, replies came from an AI agent, and compensation was refused.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b303a8233883b7380ff5235",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b303a8233883b7380ff5235",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2eb0300baacfd74d985295",
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-12-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": " $250.00 per year or more ",
+      "titleI18n": [
+        " $250.00 per year or more ",
+        "연 250달러 이상"
+      ],
+      "summary": [
+        "The reviewer finds Lovable's $250-plus annual cost far too high and gives a lower score for it.",
+        "Lovable의 연 250달러 이상 비용이 너무 비싸다며 낮은 점수를 준다."
+      ],
+      "text": "The reviewer finds Lovable's $250-plus annual cost far too high and gives a lower score for it.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2eb0300baacfd74d985295",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2eb0300baacfd74d985295",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2d2836d23c1e41b3b3211a",
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Feels like a scam for paying customers",
+      "titleI18n": [
+        "Feels like a scam for paying customers",
+        "유료 고객에게는 사기처럼 느껴집니다"
+      ],
+      "summary": [
+        "After paying for a Revolut bundle and extra credits, the reviewer lost the promotional Lite plan and was told it could not be restored, with the reply coming from an AI agent.",
+        "Revolut 번들로 Lite 프로모션을 받은 뒤 추가 크레딧까지 샀는데 프로모션이 사라졌고 복구가 안 된다는 답만 AI 상담원에게서 받았다고 말한다."
+      ],
+      "text": "After paying for a Revolut bundle and extra credits, the reviewer lost the promotional Lite plan and was told it could not be restored, with the reply coming from an AI agent.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2d2836d23c1e41b3b3211a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2d2836d23c1e41b3b3211a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2c973c319bddc013abfae5",
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Six months of payments and work — account permanently blocked without warning",
+      "titleI18n": [
+        "Six months of payments and work — account permanently blocked without warning",
+        "6개월 결제와 작업 — 예고 없이 계정 영구 차단"
+      ],
+      "summary": [
+        "A six-month paying customer had the account permanently suspended under an unnamed jurisdictional restriction, with no project transfer and the suggestion to start over.",
+        "6개월간 유료로 쓴 계정이 명시되지 않은 지역 제한으로 영구 정지됐고, 프로젝트 이전도 없이 새로 시작하라는 답을 받았다고 말한다."
+      ],
+      "text": "A six-month paying customer had the account permanently suspended under an unnamed jurisdictional restriction, with no project transfer and the suggestion to start over.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b2c973c319bddc013abfae5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2c973c319bddc013abfae5",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2ba87d51695ec650be9020",
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Amazing AI builder maybe the best in…",
+      "titleI18n": [
+        "Amazing AI builder maybe the best in…",
+        "놀라운 AI 빌더, 어쩌면 최고…"
+      ],
+      "summary": [
+        "A short five-star review calling Lovable possibly the best AI app builder on the market.",
+        "Lovable을 시장 최고의 AI 앱 빌더로 꼽는 짧은 5점 리뷰."
+      ],
+      "text": "A short five-star review calling Lovable possibly the best AI app builder on the market.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2ba87d51695ec650be9020",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2ba87d51695ec650be9020",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2f9d47299cda405020a45c",
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great in minutes what I wanted",
+      "titleI18n": [
+        "Great in minutes what I wanted",
+        "몇 분 만에 원하는 결과"
+      ],
+      "summary": [
+        "The reviewer got the wanted result in minutes, saying GitHub Copilot and Claude took much longer with worse output.",
+        "GitHub Copilot이나 Claude로는 더 오래 걸리고 결과도 별로였는데 Lovable은 몇 분 만에 원하는 결과를 줬다고 말한다."
+      ],
+      "text": "The reviewer got the wanted result in minutes, saying GitHub Copilot and Claude took much longer with worse output.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2f9d47299cda405020a45c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2f9d47299cda405020a45c",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b3022a3e886e5347eb9c13f",
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Robotic support hiding behind changing names",
+      "titleI18n": [
+        "Robotic support hiding behind changing names",
+        "이름을 바꿔가며 숨는 로봇 상담"
+      ],
+      "summary": [
+        "After an unused Pro subscription renewed, the reviewer got only copy-pasted refusals under three different agent names and no goodwill refund.",
+        "쓰지 않은 Pro 구독이 갱신된 뒤 환불을 요청했지만 세 개의 다른 상담원 이름으로 똑같은 복사·붙여넣기 거절만 받았다고 말한다."
+      ],
+      "text": "After an unused Pro subscription renewed, the reviewer got only copy-pasted refusals under three different agent names and no goodwill refund.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b3022a3e886e5347eb9c13f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b3022a3e886e5347eb9c13f",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2d555f949526d21e27fb6d",
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "It is a struggle to understand how the…",
+      "titleI18n": [
+        "It is a struggle to understand how the…",
+        "어떻게 쓰는지 이해하기 어렵습니다…"
+      ],
+      "summary": [
+        "The reviewer finds Canva hard to understand for beginners and asks for a start-to-finish starter-project video or live onboarding sessions.",
+        "초보자가 Canva를 이해하기 어렵다며 처음부터 끝까지 따라 하는 입문 프로젝트 영상이나 실시간 교육을 요청한다."
+      ],
+      "text": "The reviewer finds Canva hard to understand for beginners and asks for a start-to-finish starter-project video or live onboarding sessions.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b2d555f949526d21e27fb6d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2d555f949526d21e27fb6d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2dc76e67dbe6c86a09e3a4",
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-12-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Huge increase in allowance usage",
+      "titleI18n": [
+        "Huge increase in allowance usage",
+        "허용량 사용량이 크게 늘었습니다"
+      ],
+      "summary": [
+        "After the 'Cora' AI rollout the same slide deck eats about 13% of the monthly allowance instead of 3%, leaving the reviewer feeling cheated.",
+        "Cora AI 도입 후 같은 발표 자료를 만드는 데 월 허용량의 3%가 아니라 13%가 들어 속은 기분이라고 말한다."
+      ],
+      "text": "After the 'Cora' AI rollout the same slide deck eats about 13% of the monthly allowance instead of 3%, leaving the reviewer feeling cheated.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2dc76e67dbe6c86a09e3a4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2dc76e67dbe6c86a09e3a4",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b30ccbe6f1f0dc7f6ed264e",
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I'm giving it a 3 just because I can't…",
+      "titleI18n": [
+        "I'm giving it a 3 just because I can't…",
+        "더 나은 게 없어서 3점을 줍니다…"
+      ],
+      "summary": [
+        "The reviewer stays because they cannot find better, but complains about frequent outages mid-work, juvenile animations and AI voices, and basic features locked behind payment.",
+        "더 나은 대안이 없어 계속 쓰지만, 작업 중 잦은 접속 끊김과 유치한 애니메이션·AI 음성, 유료로 잠긴 기본 기능에 불만을 말한다."
+      ],
+      "text": "The reviewer stays because they cannot find better, but complains about frequent outages mid-work, juvenile animations and AI voices, and basic features locked behind payment.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b30ccbe6f1f0dc7f6ed264e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b30ccbe6f1f0dc7f6ed264e",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b30630e54047938094c07fc",
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "It was so easy and everything was perfect!",
+      "titleI18n": [
+        "It was so easy and everything was perfect!",
+        "너무 쉬웠고 모든 게 완벽했어요!"
+      ],
+      "summary": [
+        "A self-described non-technical user found Canva very easy to use.",
+        "스스로 컴퓨터를 잘 모른다고 하는 사용자가 Canva가 매우 쉽다고 말한다."
+      ],
+      "text": "A self-described non-technical user found Canva very easy to use.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b30630e54047938094c07fc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b30630e54047938094c07fc",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2feb882a1e0e8c61064278",
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I found exactly what I was looking for…",
+      "titleI18n": [
+        "I found exactly what I was looking for…",
+        "찾던 걸 정확히 찾았어요…"
+      ],
+      "summary": [
+        "The reviewer found exactly the template they needed and valued being able to edit it freely.",
+        "원하던 템플릿을 정확히 찾았고 자유롭게 편집할 수 있어서 좋았다고 말한다."
+      ],
+      "text": "The reviewer found exactly the template they needed and valued being able to edit it freely.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2feb882a1e0e8c61064278",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2feb882a1e0e8c61064278",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b236b0a6713dfeb50c3820f",
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Webflow has started to scam its own customers",
+      "titleI18n": [
+        "Webflow has started to scam its own customers",
+        "Webflow가 이제 자기 고객을 사기 치기 시작했습니다"
+      ],
+      "summary": [
+        "A monthly customer was charged $468 plus tax for a one-year add-on they did not intentionally buy and was told add-ons are non-refundable.",
+        "월 구독 사용자가 의도하지 않은 연간 애드온으로 468달러와 세금이 청구됐고 애드온은 환불 불가라는 답을 받았다고 말한다."
+      ],
+      "text": "A monthly customer was charged $468 plus tax for a one-year add-on they did not intentionally buy and was told add-ons are non-refundable.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b236b0a6713dfeb50c3820f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b236b0a6713dfeb50c3820f",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2a3b69da84bde91fb6cd53",
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Extremely complex to use",
+      "titleI18n": [
+        "Extremely complex to use",
+        "사용하기가 지나치게 복잡합니다"
+      ],
+      "summary": [
+        "The reviewer calls Webflow extremely complex, with difficult visual formatting, poor integrations and weak SEO/GEO.",
+        "Webflow가 지나치게 복잡하고 시각적 서식이 어렵고 외부 연동과 SEO/GEO도 약하다고 말한다."
+      ],
+      "text": "The reviewer calls Webflow extremely complex, with difficult visual formatting, poor integrations and weak SEO/GEO.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b2a3b69da84bde91fb6cd53",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a3b69da84bde91fb6cd53",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b00fd0fa4ff2348b7d37708",
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged $468 for an unused \"seat\" after I cancelled, then refused a refund",
+      "titleI18n": [
+        "Charged $468 for an unused \"seat\" after I cancelled, then refused a refund",
+        "해지 후에도 쓰지 않은 좌석으로 468달러가 청구됐고 환불도 거부됐습니다"
+      ],
+      "summary": [
+        "Four months after canceling and deleting the site, the reviewer was billed $468 to renew an unused seat because seats are billed separately from the plan; the refund was refused.",
+        "해지하고 사이트를 삭제한 4개월 뒤에도 좌석이 플랜과 따로 청구돼 안 쓰는 좌석 갱신비 468달러가 나왔고 환불도 거절됐다고 말한다."
+      ],
+      "text": "Four months after canceling and deleting the site, the reviewer was billed $468 to renew an unused seat because seats are billed separately from the plan; the refund was refused.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b00fd0fa4ff2348b7d37708",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b00fd0fa4ff2348b7d37708",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b181ee8f8fa0cba6c049334",
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Bad pricing policy ",
+      "titleI18n": [
+        "Bad pricing policy ",
+        "나쁜 가격 정책"
+      ],
+      "summary": [
+        "The reviewer says Webflow adds extras without agreement on an annual subscription and refuses refunds.",
+        "Webflow가 동의 없이 연간 구독에 추가 항목을 붙이고 환불도 거부한다고 말한다."
+      ],
+      "text": "The reviewer says Webflow adds extras without agreement on an annual subscription and refuses refunds.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b181ee8f8fa0cba6c049334",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b181ee8f8fa0cba6c049334",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b17b9bbe92c7b3f6e9d3859",
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible Experience",
+      "titleI18n": [
+        "Terrible Experience",
+        "끔찍한 경험"
+      ],
+      "summary": [
+        "After paying over $1.4k for hosting, the reviewer found extracting invoices from a closed account a mess and says there is no real public support.",
+        "호스팅에 1,400달러 넘게 쓴 뒤 계정을 닫았는데 인보이스를 받는 게 엉망이었고 공개 지원도 없다고 말한다."
+      ],
+      "text": "After paying over $1.4k for hosting, the reviewer found extracting invoices from a closed account a mess and says there is no real public support.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b17b9bbe92c7b3f6e9d3859",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b17b9bbe92c7b3f6e9d3859",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b18cfb7e0c537956957c409",
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-12-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I've been using Webflow for a few years…",
+      "titleI18n": [
+        "I've been using Webflow for a few years…",
+        "Webflow를 몇 년째 쓰고 있습니다…"
+      ],
+      "summary": [
+        "A long-time Webflow user who maintains client sites says it fits clients' needs and customer-service replies have been personal and positive.",
+        "고객 사이트를 관리하는 장기 사용자가 Webflow가 고객 요구에 맞고 고객 지원도 친절하게 답해 왔다고 말한다."
+      ],
+      "text": "A long-time Webflow user who maintains client sites says it fits clients' needs and customer-service replies have been personal and positive.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b18cfb7e0c537956957c409",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b18cfb7e0c537956957c409",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 1613,
+      "url": "https://www.g2.com/products/figma/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "4": "16",
+        "5": "82"
+      },
+      "notes": "From G2 page snapshot (last updated Nov 4, 2026) returned in search results on 2026-12-28; G2 blocks direct fetch (403)."
+    },
+    {
+      "companyId": "figma",
+      "company": "Figma",
+      "platform": "Trustpilot",
+      "rating": 1.8,
+      "reviewCount": 247,
+      "url": "https://www.trustpilot.com/review/figma.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 177,
+      "url": "https://www.g2.com/products/framer/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "2",
+        "2": "0",
+        "3": "2",
+        "4": "18",
+        "5": "76"
+      },
+      "notes": "From G2 page snapshot in search results on 2026-12-28."
+    },
+    {
+      "companyId": "framer",
+      "company": "Framer",
+      "platform": "Trustpilot",
+      "rating": 1.6,
+      "reviewCount": 160,
+      "url": "https://www.trustpilot.com/review/framer.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "G2",
+      "rating": 4.6,
+      "reviewCount": 519,
+      "url": "https://www.g2.com/products/lovable/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "1",
+        "2": "0",
+        "3": "1",
+        "4": "14",
+        "5": "81"
+      },
+      "notes": "From G2 page snapshot (last updated Nov 27, 2026) in search results on 2026-12-28."
+    },
+    {
+      "companyId": "lovable",
+      "company": "Lovable",
+      "platform": "Trustpilot",
+      "rating": 4.2,
+      "reviewCount": 2145,
+      "url": "https://www.trustpilot.com/review/lovable.dev",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 8039,
+      "url": "https://www.g2.com/products/canva/reviews",
+      "collectedAt": "2026-12-28",
+      "notes": "From G2 website-builder category snapshot in search results on 2026-12-28."
+    },
+    {
+      "companyId": "canva",
+      "company": "Canva",
+      "platform": "Trustpilot",
+      "rating": 3.9,
+      "reviewCount": 9167,
+      "url": "https://www.trustpilot.com/review/canva.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 999,
+      "url": "https://www.g2.com/products/webflow/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "2",
+        "2": "1",
+        "3": "3",
+        "4": "21",
+        "5": "71"
+      },
+      "notes": "From G2 page snapshot in search results on 2026-12-28."
+    },
+    {
+      "companyId": "webflow",
+      "company": "Webflow",
+      "platform": "Trustpilot",
+      "rating": 1.4,
+      "reviewCount": 255,
+      "url": "https://www.trustpilot.com/review/webflow.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "penpot",
+      "company": "Penpot",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 10,
+      "url": "https://www.g2.com/products/penpot/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "4": "30",
+        "5": "70"
+      },
+      "notes": "From G2 page snapshot in search results on 2026-12-28."
+    },
+    {
+      "companyId": "penpot",
+      "company": "Penpot",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/penpot.app",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot: 'Be the first to review penpot.app', 0 reviews."
+    },
+    {
+      "companyId": "builder-io",
+      "company": "Builder.io",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 27,
+      "url": "https://www.g2.com/products/builder-io/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "7",
+        "2": "0",
+        "3": "0",
+        "4": "11",
+        "5": "81"
+      },
+      "notes": "From G2 page snapshot in search results on 2026-12-28."
+    },
+    {
+      "companyId": "builder-io",
+      "company": "Builder.io",
+      "platform": "Trustpilot",
+      "rating": 2.6,
+      "reviewCount": 6,
+      "url": "https://www.trustpilot.com/review/builder.io",
+      "collectedAt": "2026-12-28",
+      "notes": "All 4 readable Trustpilot reviews are dated 2025-06-19 to 2026-06-16, outside the window, so no Builder.io rows in competitorReviews[]."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-28",
+    "pages": [],
+    "counts": {
+      "figma": 6,
+      "framer": 7,
+      "lovable": 6,
+      "canva": 6,
+      "webflow": 6
+    }
+  },
+  "brandLogos": {
+    "paper": "/brand/agent-mochi.webp",
+    "figma": "",
+    "framer": "",
+    "lovable": "",
+    "canva": "",
+    "webflow": "",
+    "penpot": "",
+    "builder-io": ""
+  },
+  "names": {
+    "paper": "Paper",
+    "figma": "Figma",
+    "framer": "Framer",
+    "lovable": "Lovable",
+    "canva": "Canva",
+    "webflow": "Webflow",
+    "penpot": "Penpot",
+    "builder-io": "Builder.io"
+  },
+  "profiles": {
+    "paper": {
+      "model": [
+        "UI/UX Design & Prototyping (AI-agent-native design canvas)",
+        "UI/UX 디자인·프로토타이핑 (AI 에이전트 네이티브 디자인 캔버스)"
+      ],
+      "price": [
+        "From $0",
+        "시작가 $0"
+      ],
+      "priceUrl": "https://paper.design/pricing",
+      "difference": [
+        "Paper is a web-native design canvas built on real HTML and CSS that lets design teams and AI coding agents read, write and round-trip designs through MCP.",
+        "Paper는 실제 HTML/CSS로 렌더링되는 웹 네이티브 디자인 캔버스로, 디자인 팀과 AI 코딩 에이전트가 MCP를 통해 같은 파일을 읽고 쓰고 코드와 왕복할 수 있게 한다."
+      ]
+    }
+  },
+  "ownId": "paper"
+}

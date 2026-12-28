@@ -1,0 +1,139 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Paper",
+      "domain": "paper.design",
+      "visits": 557230,
+      "mom": -8.77,
+      "search": 22.9,
+      "direct": 49.5,
+      "source": "https://vaneform.com/e/paper-design",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Figma",
+      "domain": "figma.com",
+      "visits": 75470000,
+      "mom": -5.31,
+      "search": 12.4,
+      "direct": 70,
+      "source": "https://vaneform.com/e/figma-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "The incumbent multiplayer design tool; Paper's comparison page argues Figma's proprietary WebGL canvas forces developers and agents to translate designs into code, unlike Paper's real HTML/CSS."
+    },
+    {
+      "name": "Pencil",
+      "domain": "pencil.dev",
+      "visits": 29040,
+      "mom": -42.08,
+      "search": 31.9,
+      "direct": 39.8,
+      "source": "https://vaneform.com/e/pencil-dev",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Pen.dev's 'agentic canvas' shipped as a desktop app + IDE extension with a .pen JSON format; Paper's compare page positions it as local, single-user, with a custom renderer that needs translation to HTML/CSS."
+    },
+    {
+      "name": "Subframe",
+      "domain": "subframe.com",
+      "visits": 85030,
+      "mom": -14.76,
+      "search": 26.9,
+      "direct": 47.8,
+      "source": "https://vaneform.com/e/subframe-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Design & build in one tool' — a visual editor that outputs production React/Tailwind UI; nearest visual-design-to-code rival in the same UI/UX prototyping niche."
+    },
+    {
+      "name": "Magic Patterns",
+      "domain": "magicpatterns.com",
+      "visits": 157360,
+      "mom": -18.73,
+      "search": 15.8,
+      "direct": 56.5,
+      "source": "https://vaneform.com/e/magicpatterns-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'AI design tool for product teams' — prompt-to-UI generation for product teams, the same AI-assisted design buyer."
+    },
+    {
+      "name": "Onlook",
+      "domain": "onlook.com",
+      "visits": 23610,
+      "mom": 113.35,
+      "search": 31.1,
+      "direct": 53.5,
+      "source": "https://vaneform.com/e/onlook-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Positions itself as 'Cursor for Designers' — a visual editor where edits write straight to code, the closest AI-editor framing to Paper."
+    },
+    {
+      "name": "v0",
+      "domain": "v0.app",
+      "visits": 2300000,
+      "mom": -17.02,
+      "search": 21.3,
+      "direct": 60.3,
+      "source": "https://vaneform.com/e/v0-app",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Vercel's prompt-to-app builder (Vaneform category: AI App Builders & Low-Code); competes for the 'describe it and get UI' workflow rather than hand-design."
+    },
+    {
+      "name": "Framer",
+      "domain": "framer.com",
+      "visits": 4650000,
+      "mom": -6.47,
+      "search": 20.4,
+      "direct": 54.5,
+      "source": "https://vaneform.com/e/framer-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Design canvas that publishes websites and landing pages (Vaneform category: Website & Landing Page Builders); overlaps on hand-designed marketing sites and web-native rendering."
+    },
+    {
+      "name": "Penpot",
+      "domain": "penpot.app",
+      "visits": 472630,
+      "mom": -18.04,
+      "search": 42.5,
+      "direct": 31.9,
+      "source": "https://vaneform.com/e/penpot-app",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Design & prototyping platform in the same UI/UX niche; its traffic is 42.5% search, the most SEO-driven rival in this set."
+    },
+    {
+      "name": "Sketch",
+      "domain": "sketch.com",
+      "visits": 344450,
+      "mom": 6.29,
+      "search": 28.6,
+      "direct": 59.1,
+      "source": "https://vaneform.com/e/sketch-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Established Mac design tool (Vaneform: UI/UX Design & Prototyping); grows 6.29% MoM while Paper and most peers declined in Nov 2026."
+    },
+    {
+      "name": "Builder.io",
+      "domain": "builder.io",
+      "visits": 483770,
+      "mom": -20.46,
+      "search": 30.4,
+      "direct": 39,
+      "source": "https://vaneform.com/e/builder-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Collaborative platform to build with AI agents' — AI-agent front-end building that overlaps with Paper's agent-to-code pitch for engineering-led buyers."
+    }
+  ]
+}

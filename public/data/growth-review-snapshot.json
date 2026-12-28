@@ -1,0 +1,454 @@
+{
+  "checkedAt": "2026-12-28",
+  "ratings": [
+    {
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/paper.design",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Capterra",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.capterra.com/p/10137530/Paper-Design",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "paper",
+      "company": "Paper",
+      "platform": "Product Hunt",
+      "rating": 5,
+      "reviewCount": 8,
+      "url": "https://www.producthunt.com/products/paper-5/reviews",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rd-1yeg1pk",
+      "topic": "pricing",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1yeg1pk/sad_to_leave_but_thanks_for_the_ride/",
+      "rating": 2,
+      "titleI18n": [
+        "Sad to leave, but thanks for the ride",
+        "떠나게 되어 아쉽지만, 잘 있어요"
+      ],
+      "summary": [
+        "A long-time user says the free tier now runs out before a first mockup can be finished, forcing a switch.",
+        "오래 써온 사용자가 이제는 첫 목업도 끝내기 전에 무료 한도가 소진돼 다른 도구로 갈아타야 한다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1yn3jd6",
+      "topic": "eligibility",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1yn3jd6/any_plans_to_make_paper_available_on_windows_arm64/",
+      "rating": 3,
+      "titleI18n": [
+        "Any plans to make Paper available on Windows Arm64?",
+        "Windows Arm64용 Paper 출시 계획이 있나요?"
+      ],
+      "summary": [
+        "A user asks whether Paper will support Windows on Arm64.",
+        "사용자가 Windows Arm64 지원 계획이 있는지 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1ybj41f",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1ybj41f/whats_the_best_workflow_for_paper_especially_for/",
+      "rating": 3,
+      "titleI18n": [
+        "What's the best workflow for Paper especially for someone who likes to design stuff manually and uses AI in the post-process?",
+        "수작업 디자인을 즐기고 AI를 후처리로 쓰는 사람에게 Paper의 최적 워크플로는?"
+      ],
+      "summary": [
+        "A Figma user who designs manually before using AI asks how to move a hand-crafted canvas workflow to Paper.",
+        "AI 전에 손으로 디자인하는 Figma 사용자가 수작업 캔버스 워크플로를 Paper로 옮기는 방법을 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1ya6q30",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1ya6q30/paper_for_ios_dev/",
+      "rating": 3,
+      "titleI18n": [
+        "paper for iOS dev?",
+        "iOS 개발에도 paper를 쓸 수 있나요?"
+      ],
+      "summary": [
+        "A prospective user asks whether Paper works well for iOS development through MCP, noting Figma MCP returns Tailwind.",
+        "예비 사용자가 Figma MCP가 Tailwind를 뱉는 상황에서 Paper가 MCP로 iOS 개발에 적합한지 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1xruhi8",
+      "topic": "trust",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1xruhi8/team_told_to_stop_using_paper_since_it_doesnt/",
+      "rating": 3,
+      "titleI18n": [
+        "Team told to stop using Paper since it doesn't pass our full security review. (We're devastated!) Any timeline on SOC1 and SOC2 certification?",
+        "보안 심사를 통과하지 못해 Paper 사용을 중단하라는 지시를 받았습니다. (너무 슬퍼요!) SOC1·SOC2 인증 일정이 있나요?"
+      ],
+      "summary": [
+        "A healthcare startup team loved Paper's speed (about 30% productivity gain) but was told to return to Figma until it holds SOC 1/2 certification.",
+        "헬스케어 스타트업 팀은 Paper의 속도(생산성 약 30% 향상)를 좋아했지만 SOC 1/2 인증을 받을 때까지 Figma로 돌아가라는 지시를 받았다."
+      ]
+    },
+    {
+      "id": "rd-1xnzllm",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1xnzllm/roadmap_for_essential_design_features/",
+      "rating": 1,
+      "titleI18n": [
+        "Roadmap for essential design features?",
+        "핵심 디자인 기능 로드맵은?"
+      ],
+      "summary": [
+        "A Pro-plan team lists missing basics (masks, text styles, reliable vector editing, components, mirroring) and says Paper is slightly nicer with an agent but far worse in every other way, so it is not worth it yet.",
+        "Pro 요금제 팀이 마스크, 텍스트 스타일, 안정적인 벡터 편집, 컴포넌트, 미러링 등 기본 기능이 빠졌다며, 에이전트와 쓸 때는 조금 낫지만 그 외에는 훨씬 못해 아직 가치가 없다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1x6p14h",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x6p14h/annoying_outline_around_any_path_i_create_in/",
+      "rating": 2,
+      "titleI18n": [
+        "Annoying outline around any path I create in paper unlike in figma",
+        "Figma와 달리 paper에서 만든 모든 패스에 거슬리는 외곽선이 생깁니다"
+      ],
+      "summary": [
+        "A user complains that every path created with the pen tool gets an annoying bounding outline and wants it to behave like Figma.",
+        "사용자가 펜 도구로 만든 패스마다 거슬리는 외곽 박스가 생겨 Figma처럼 동작하길 바란다고 불평한다."
+      ]
+    },
+    {
+      "id": "rd-1x5ksgz",
+      "topic": "eligibility",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x5ksgz/any_updates_on_an_intel_mac_version_or_web_mcp/",
+      "rating": 2,
+      "titleI18n": [
+        "Any updates on an intel mac version or web mcp?",
+        "Intel Mac 버전이나 웹 MCP 소식이 있나요?"
+      ],
+      "summary": [
+        "A would-be user is blocked because there is no Intel Mac build and no way to connect agents to the browser version.",
+        "Intel Mac 빌드가 없고 브라우저 버전에 에이전트를 연결할 방법도 없어 사용을 시작하지 못하고 있다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1x1b9ii",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x1b9ii/can_you_please_share_some_good_tutorial_on_using/",
+      "rating": 3,
+      "titleI18n": [
+        "Can you please share some good tutorial on using paper? I would like to learn to use it without an agent before i connect it to claude.",
+        "paper 사용법을 알려주는 좋은 튜토리얼이 있나요? Claude와 연결하기 전에 에이전트 없이 써보고 싶습니다."
+      ],
+      "summary": [
+        "A new user can only find short single-feature tutorials and asks for a zero-to-hero guide to learning Paper without an agent.",
+        "신규 사용자가 짧은 단편 튜토리얼만 찾았고, 에이전트 없이 배우는 처음부터 끝까지의 가이드를 요청한다."
+      ]
+    },
+    {
+      "id": "rd-1x0yjwf",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1x0yjwf/please_add_components_to_paper/",
+      "rating": 2,
+      "titleI18n": [
+        "Please add components to Paper",
+        "Paper에 컴포넌트를 추가해 주세요"
+      ],
+      "summary": [
+        "A designer using Paper for company UI/UX flows says variants start drifting without a component system and asks for a Framer-like solution.",
+        "회사 UI/UX 플로우를 Paper로 그리는 디자이너가 컴포넌트 시스템이 없어 변형이 어긋난다며 Framer 같은 기능을 요청한다."
+      ]
+    },
+    {
+      "id": "rd-1wwloiq",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wwloiq/is_paper_down_3102026/",
+      "rating": 2,
+      "titleI18n": [
+        "Is paper down? 3.10.2026?",
+        "paper 다운됐나요? 2026년 10월 3일?"
+      ],
+      "summary": [
+        "A user reports Paper appears to be down and asks other users to confirm.",
+        "사용자가 Paper가 다운된 것 같다며 다른 사용자에게 확인을 요청한다."
+      ]
+    },
+    {
+      "id": "rd-1wtm566",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wtm566/why_no_lower_outline_thickness_than_1/",
+      "rating": 2,
+      "titleI18n": [
+        "Why no lower outline thickness than 1?",
+        "외곽선 두께를 1보다 얇게 설정할 수 없는 이유는?"
+      ],
+      "summary": [
+        "A new user cannot set outline thickness below 1 (wanted 0.6) and finds the setting has no effect.",
+        "신규 사용자가 외곽선 두께를 0.6으로 낮추고 싶지만 1 아래로는 설정해도 반영되지 않는다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1wsct7p",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wsct7p/components_in_paper/",
+      "rating": 3,
+      "titleI18n": [
+        "Components in Paper?",
+        "Paper에 컴포넌트는 언제쯤?"
+      ],
+      "summary": [
+        "A new user is delighted with how Paper works with Claude but finds the lack of reusable components painful and asks for a release date.",
+        "신규 사용자가 Claude와의 연동에 만족하면서도 재사용 가능한 컴포넌트가 없어 불편하다며 출시 시점을 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1wk58b9",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wk58b9/is_paper_down/",
+      "rating": 1,
+      "titleI18n": [
+        "Is paper down?",
+        "paper 다운됐나요?"
+      ],
+      "summary": [
+        "A user was logged out at work and gets only an internal error message when trying to sign back in.",
+        "직장에서 로그아웃된 뒤 다시 로그인하려 하면 내부 오류 메시지만 뜬다고 보고한다."
+      ]
+    },
+    {
+      "id": "rd-1wi0yf6",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wi0yf6/need_people_tag_in_comments/",
+      "rating": 2,
+      "titleI18n": [
+        "Need @people tag in comments",
+        "댓글에서 @people 태그 기능이 필요합니다"
+      ],
+      "summary": [
+        "A user asks for coworker mentions, inline formatting and less truncation in comments.",
+        "사용자가 댓글에서 동료 멘션, 인라인 서식, 긴 댓글 말줄임 개선을 요청한다."
+      ]
+    },
+    {
+      "id": "rd-1wgsmxv",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1wgsmxv/trouble_hugging_element/",
+      "rating": 2,
+      "titleI18n": [
+        "Trouble Hugging Element",
+        "요소 허그(fit)가 안 됩니다"
+      ],
+      "summary": [
+        "A user cannot make a parent hug its children even with fit set, leaving more than 8px of gap.",
+        "사용자가 fit으로 설정해도 부모가 자식을 감싸지 않고 8px 이상 여백이 남는다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1w9ys35",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1w9ys35/lag_while_working_zoomed/",
+      "rating": 2,
+      "titleI18n": [
+        "Lag while working zoomed",
+        "확대 작업 시 심한 렉"
+      ],
+      "summary": [
+        "A user migrating designs to Paper reports unworkable lag when zoomed in on files with a few SVGs.",
+        "디자인을 Paper로 옮기려는 사용자가 SVG 몇 개만 있어도 확대하면 쓸 수 없을 만큼 렉이 심하다고 보고한다."
+      ]
+    },
+    {
+      "id": "rd-1w95ang",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1w95ang/support_for_bolding_a_single_word_in_a_text_box/",
+      "rating": 2,
+      "titleI18n": [
+        "Support for bolding a single word in a text box",
+        "텍스트 박스에서 단어 하나만 굵게 하는 기능"
+      ],
+      "summary": [
+        "A user says the inability to bold a single word or character is the main reason they are still on Figma.",
+        "사용자가 단어나 글자 하나만 굵게 못 하는 것이 아직 Figma에 남아 있는 주된 이유라고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1w1d8l0",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1w1d8l0/paperdesign_feedback/",
+      "rating": 4,
+      "titleI18n": [
+        "Paper.design Feedback",
+        "Paper.design 피드백"
+      ],
+      "summary": [
+        "An agency that switched to the paid plan and dropped Figma praises Paper for agentic workflows but says client permissions and a FigJam-style whiteboard are still missing.",
+        "유료로 전환하고 Figma를 버린 에이전시가 에이전트 워크플로에서 Paper를 칭찬하면서도 클라이언트 권한과 FigJam 같은 화이트보드가 아직 없다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1vx4d6j",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vx4d6j/image_generation_image_reference/",
+      "rating": 3,
+      "titleI18n": [
+        "Image generation image reference",
+        "이미지 생성 시 참조 이미지 기능"
+      ],
+      "summary": [
+        "A user asks whether an uploaded image can be used as a reference for Paper's image generation.",
+        "업로드한 이미지를 Paper 이미지 생성의 참조로 쓸 수 있는지 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1vv66zh",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vv66zh/what_is_paper/",
+      "rating": 3,
+      "titleI18n": [
+        "what is paper?",
+        "paper가 뭐예요?"
+      ],
+      "summary": [
+        "A newcomer cannot figure out what Paper does, whether Figma files transfer, or how it helps, and finds few good tutorials.",
+        "처음 온 사용자가 Paper가 무엇을 하는지, Figma 파일을 옮길 수 있는지, 어떤 도움이 되는지 이해하지 못하고 마땅한 튜토리얼도 없다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1vqka4f",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vqka4f/my_manager_is_asking_us_to_use_paper_design_for/",
+      "rating": 3,
+      "titleI18n": [
+        "My manager is asking us to use Paper Design for Dev Hand-off, not just design files but also useable code for production. What do i do?!?",
+        "매니저가 디자인 파일뿐 아니라 프로덕션에 쓸 수 있는 코드까지 Paper Design으로 dev 핸드오프하라고 합니다. 어떻게 해야 하나요?!?"
+      ],
+      "summary": [
+        "A designer asks for help because management expects production-usable code from Paper hand-off without any design system or tokens in place.",
+        "디자인 시스템이나 토큰 없이 Paper 핸드오프로 곧바로 쓸 수 있는 코드를 내야 하는 상황이라며 도움을 청한다."
+      ]
+    },
+    {
+      "id": "rd-1vna9rb",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vna9rb/why_archive_and_not_delete/",
+      "rating": 2,
+      "titleI18n": [
+        "Why archive and not delete?",
+        "삭제 대신 보관만 되는 이유는?"
+      ],
+      "summary": [
+        "A user asks why old boards and files can only be archived and never permanently deleted.",
+        "오래된 보드와 파일을 영구 삭제할 수 없고 보관만 되는 이유를 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1vkgxu5",
+      "topic": "pricing",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vkgxu5/estimate_usage_limits/",
+      "rating": 2,
+      "titleI18n": [
+        "Estimate Usage Limits?",
+        "사용량 한도를 가늠하고 싶습니다"
+      ],
+      "summary": [
+        "A first-time tester hit the free MCP limit within four minutes and wants to know how Pro usage limits actually work before upgrading.",
+        "첫 테스트에서 4분 만에 무료 MCP 한도에 걸린 사용자가 Pro로 올리기 전에 실제 사용량 한도가 어떻게 되는지 알고 싶다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1vjds3b",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1vjds3b/website_to_paper_taking_too_long/",
+      "rating": 2,
+      "titleI18n": [
+        "Website to Paper, taking too long?",
+        "웹사이트를 Paper로 옮기는데 너무 오래 걸리나요?"
+      ],
+      "summary": [
+        "A new user found importing a simple contact page took a very long time and asks whether that is normal.",
+        "간단한 문의 페이지를 가져오는 데 너무 오래 걸려서 이게 정상인지 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1uy326k",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1uy326k/paper_feedback/",
+      "rating": 4,
+      "titleI18n": [
+        "Paper Feedback",
+        "Paper 피드백"
+      ],
+      "summary": [
+        "A designer-engineer calls Paper the most exciting design tool in years for bridging code and design, but asks for basic drawing tools, a simpler link-based handoff and commenting.",
+        "디자이너 출신 엔지니어가 코드와 디자인을 잇는 Paper를 오랜만에 가장 흥미로운 도구라 칭찬하면서도 기본 도형 도구, 링크 기반 핸드오프, 댓글 기능을 요청한다."
+      ]
+    },
+    {
+      "id": "rd-1uldghh",
+      "topic": "value",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1uldghh/paper_vs_claude_design/",
+      "rating": 2,
+      "titleI18n": [
+        "Paper vs Claude Design",
+        "Paper와 Claude Design 비교"
+      ],
+      "summary": [
+        "A former fan asks whether anyone still uses Paper now that Claude Design 2.0 is usable for ideation, noting Paper costs more.",
+        "예전 팬이 Claude Design 2.0이 아이디어 탐색에 쓸 만해진 지금도 Paper를 쓰는 사람이 있는지, Paper가 더 비싸다고 지적하며 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1ul7bl5",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1ul7bl5/am_i_missing_something_how_to_leave/",
+      "rating": 2,
+      "titleI18n": [
+        "Am I missing something, how to leave comments/feedback on a design?",
+        "제가 뭘 놓친 걸까요? 디자인에 댓글/피드백을 남기려면?"
+      ],
+      "summary": [
+        "A new user cannot find any way for a client to leave comments on a shared Paper design other than cursor chat.",
+        "신규 사용자가 커서 채팅 외에는 클라이언트가 공유된 Paper 디자인에 댓글을 남길 방법이 없다고 말한다."
+      ]
+    },
+    {
+      "id": "rd-1uk6ec9",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1uk6ec9/issues_with_claude_wanting_https/",
+      "rating": 2,
+      "titleI18n": [
+        "Issues with Claude wanting https?",
+        "Claude 연결 시 https 주소를 요구하는 문제?"
+      ],
+      "summary": [
+        "A user asks whether others hit a problem where Claude will not accept the Paper connection address without https.",
+        "Claude가 Paper 연결 주소를 https 없이는 받지 않는 문제를 겪는지 다른 사용자에게 묻는다."
+      ]
+    },
+    {
+      "id": "rd-1url29u",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/paperdesign/comments/1url29u/app_store_screens/",
+      "rating": 3,
+      "titleI18n": [
+        "App Store screens",
+        "앱스토어 스크린샷"
+      ],
+      "summary": [
+        "A user asks whether anyone has made App Store screenshots with Claude and Paper.",
+        "Claude와 Paper로 앱스토어 스크린샷을 만들어 본 사람이 있는지 묻는다."
+      ]
+    }
+  ]
+}
